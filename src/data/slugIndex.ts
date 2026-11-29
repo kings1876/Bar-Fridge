@@ -263,7 +263,9 @@ export const BLOG_SLUG_BY_ID: Record<string, string> = {
   "bar-and-fridge-guide": "bar-and-fridge-guide",
   "bar-fridge-adelaide-guide": "bar-fridge-adelaide-guide",
   "80-litre-bar-fridge-guide": "80-litre-bar-fridge-guide",
-  "43l-bar-fridge-guide": "43l-bar-fridge-guide"
+  "43l-bar-fridge-guide": "43l-bar-fridge-guide",
+  "freezers-for-sale-perth-guide": "freezers-for-sale-perth-guide",
+  "outdoor-fridge-freezer-guide": "outdoor-fridge-freezer-guide"
 };
 
 export interface BlogCard {
@@ -823,6 +825,24 @@ export const BLOG_CARDS: BlogCard[] = [
     "title": "43L Bar Fridge: 42 and 46 Litre Mini Fridges From $297",
     "excerpt": "Looking for a 43L bar fridge? Our nearest sizes are 42, 46 and 50 litres, holding 38 to 62 cans, from $297. Compare real sizes, noise and ratings. Free shipping.",
     "image": "/images/products/schmick-rf-42-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "freezers-for-sale-perth-guide",
+    "slug": "freezers-for-sale-perth-guide",
+    "title": "Freezers for Sale Perth: 7 Bar and Upright Models From $427",
+    "excerpt": "Shopping for freezers for sale Perth wide? Compare 7 bar, under counter and upright freezers from $427 with real sizes, noise and ratings. Free shipping to WA.",
+    "image": "/images/products/schmick-bd36-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "outdoor-fridge-freezer-guide",
+    "slug": "outdoor-fridge-freezer-guide",
+    "title": "Outdoor Fridge Freezer: Alfresco Fridge and Freezer Pairs",
+    "excerpt": "Planning an outdoor fridge freezer? We do not sell a single outdoor unit, but pair a tropical rated outdoor fridge with a freezer from $2,338. Real sizes, free shipping.",
+    "image": "/images/products/rhino-gsp1h-ss-1.webp",
     "category": "Buying Guides",
     "readTime": "8 min read"
   }

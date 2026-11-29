@@ -207,6 +207,18 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
     description:
       'Buying an outdoor bar fridge? Compare 11 weatherproof and marine grade stainless models from $2,057, plus covered patio fridges from $397. Free shipping.'
   },
+  'freezers-for-sale-perth-guide': {
+    keyword: 'freezers for sale perth',
+    title: 'Freezers for Sale Perth: 7 Models From $427, Free Shipping',
+    description:
+      'Freezers for sale Perth: 7 bar, under counter and upright freezers from $427 with real sizes and ratings. Free shipping to WA and a 2 year warranty.'
+  },
+  'outdoor-fridge-freezer-guide': {
+    keyword: 'outdoor fridge freezer',
+    title: 'Outdoor Fridge Freezer: Alfresco Pairs From $2,338',
+    description:
+      'Outdoor fridge freezer? Pair a tropical rated outdoor fridge with a freezer from $2,338. Real sizes, WA heat tips, free shipping and a 2 year warranty.'
+  },
   '80-litre-bar-fridge-guide': {
     keyword: '80 litre bar fridge',
     title: '80 Litre Bar Fridge: Closest Sizes, 69 to 89 Litres',

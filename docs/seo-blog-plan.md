@@ -122,3 +122,7 @@ bar-refrigerator-sizes-guide (primary: bar refrigerator sizes, informational ban
 ## Published ahead of calendar (28 Nov 2026)
 
 - Two transactional size posts: 80-litre-bar-fridge-guide (nearest real sizes 65 to 89 litres; four 70 litre models hold exactly 80 cans) and 43l-bar-fridge-guide (42, 46 and 50 litre families; supporting terms include mini bar and fridge and fridge for mini bar, 480 searches each). Each has a quick answer, a table, a hero and 4 to 5 inline product images under 100 KB.
+
+## Published ahead of calendar (29 Nov 2026)
+
+- Two transactional WA-relevant posts: freezers-for-sale-perth-guide (7 freezers; says plainly no chest freezers and that uprights are 214 and 241 litres; only the BD36 and BDC60 are tropical rated) and outdoor-fridge-freezer-guide (no single unit sold, so pairs an outdoor fridge with a tropical rated freezer from $2,338; 43C only claimed where the ENV2H-SS title states it). Each has a quick answer, a table, a hero and 4 inline product images under 100 KB.

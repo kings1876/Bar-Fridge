@@ -43,3 +43,5 @@ Words = article body (H1 to footer) on the built page.
 | bar-fridge-adelaide-guide | bar fridge adelaide | bar fridges adelaide, bar fridges adelaide sa, outdoor fridge sale, glass door fridge for sale | 1,231 |
 | 80-litre-bar-fridge-guide | 80 litre bar fridge | 75l bar fridge, 75 litre bar fridge, 65l bar fridge, 70 litre fridge | 1,214 |
 | 43l-bar-fridge-guide | 43l bar fridge | 50l bar fridge, mini bar and fridge, fridge for mini bar, bar mini fridge | 1,212 |
+| freezers-for-sale-perth-guide | freezers for sale perth | upright freezer perth, upright freezers perth, freezers perth wa, chest freezers perth | 1,331 |
+| outdoor-fridge-freezer-guide | outdoor fridge freezer | outdoor fridge and freezer, outdoor refrigerator and freezer, outdoor refrigerator with freezer, outdoor freezer | 1,289 |

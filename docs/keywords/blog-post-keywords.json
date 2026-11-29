@@ -350,5 +350,23 @@
       "fridge for mini bar",
       "bar mini fridge"
     ]
+  },
+  "freezers-for-sale-perth-guide": {
+    "primary": "freezers for sale perth",
+    "supporting": [
+      "upright freezer perth",
+      "upright freezers perth",
+      "freezers perth wa",
+      "chest freezers perth"
+    ]
+  },
+  "outdoor-fridge-freezer-guide": {
+    "primary": "outdoor fridge freezer",
+    "supporting": [
+      "outdoor fridge and freezer",
+      "outdoor refrigerator and freezer",
+      "outdoor refrigerator with freezer",
+      "outdoor freezer"
+    ]
   }
 }
