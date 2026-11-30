@@ -126,3 +126,7 @@ bar-refrigerator-sizes-guide (primary: bar refrigerator sizes, informational ban
 ## Published ahead of calendar (29 Nov 2026)
 
 - Two transactional WA-relevant posts: freezers-for-sale-perth-guide (7 freezers; says plainly no chest freezers and that uprights are 214 and 241 litres; only the BD36 and BDC60 are tropical rated) and outdoor-fridge-freezer-guide (no single unit sold, so pairs an outdoor fridge with a tropical rated freezer from $2,338; 43C only claimed where the ENV2H-SS title states it). Each has a quick answer, a table, a hero and 4 inline product images under 100 KB.
+
+## Published ahead of calendar (30 Nov 2026)
+
+- Two transactional posts: 2-door-under-bench-commercial-fridge-guide (14 twin door fridges 850 mm or less, grouped by height 800/840/875 mm; written from a real WA customer height limit) and man-cave-fridges-guide (budget ladder, tropical rated garage picks, freezer for ice). Each has a quick answer, a table, a hero and 4 to 5 inline product images under 100 KB.

@@ -207,6 +207,18 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
     description:
       'Buying an outdoor bar fridge? Compare 11 weatherproof and marine grade stainless models from $2,057, plus covered patio fridges from $397. Free shipping.'
   },
+  '2-door-under-bench-commercial-fridge-guide': {
+    keyword: '2 door under bench commercial fridge',
+    title: '2 Door Under Bench Commercial Fridge: 800 to 875 mm',
+    description:
+      '2 door under bench commercial fridge? 14 twin door fridges are 850 mm or less, from $1,687. Compare heights and sizes. Free shipping, 2 year warranty.'
+  },
+  'man-cave-fridges-guide': {
+    keyword: 'man cave fridges',
+    title: 'Man Cave Fridges: Branded and Retro From $297',
+    description:
+      'Man cave fridges from $297: branded, retro and tropical rated beer fridges for a garage or shed, plus a freezer for ice. Free shipping, 2 year warranty.'
+  },
   'freezers-for-sale-perth-guide': {
     keyword: 'freezers for sale perth',
     title: 'Freezers for Sale Perth: 7 Models From $427, Free Shipping',

@@ -265,7 +265,9 @@ export const BLOG_SLUG_BY_ID: Record<string, string> = {
   "80-litre-bar-fridge-guide": "80-litre-bar-fridge-guide",
   "43l-bar-fridge-guide": "43l-bar-fridge-guide",
   "freezers-for-sale-perth-guide": "freezers-for-sale-perth-guide",
-  "outdoor-fridge-freezer-guide": "outdoor-fridge-freezer-guide"
+  "outdoor-fridge-freezer-guide": "outdoor-fridge-freezer-guide",
+  "2-door-under-bench-commercial-fridge-guide": "2-door-under-bench-commercial-fridge-guide",
+  "man-cave-fridges-guide": "man-cave-fridges-guide"
 };
 
 export interface BlogCard {
@@ -843,6 +845,24 @@ export const BLOG_CARDS: BlogCard[] = [
     "title": "Outdoor Fridge Freezer: Alfresco Fridge and Freezer Pairs",
     "excerpt": "Planning an outdoor fridge freezer? We do not sell a single outdoor unit, but pair a tropical rated outdoor fridge with a freezer from $2,338. Real sizes, free shipping.",
     "image": "/images/products/rhino-gsp1h-ss-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "2-door-under-bench-commercial-fridge-guide",
+    "slug": "2-door-under-bench-commercial-fridge-guide",
+    "title": "2 Door Under Bench Commercial Fridge: Heights 800 to 875 mm",
+    "excerpt": "Need a 2 door under bench commercial fridge? 14 twin door fridges are 850 mm tall or less, from $1,687. Compare real heights, sizes and prices. Free shipping.",
+    "image": "/images/products/schmick-sk206-sd-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "man-cave-fridges-guide",
+    "slug": "man-cave-fridges-guide",
+    "title": "Man Cave Fridges: Branded and Retro Fridges From $297",
+    "excerpt": "Building a man cave? Compare branded, retro and tropical rated fridges from $297, plus a freezer for the ice, with real sizes and prices. Free shipping.",
+    "image": "/images/products/schmick-rf-42-1.webp",
     "category": "Buying Guides",
     "readTime": "8 min read"
   }

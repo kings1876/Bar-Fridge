@@ -368,5 +368,23 @@
       "outdoor refrigerator with freezer",
       "outdoor freezer"
     ]
+  },
+  "2-door-under-bench-commercial-fridge-guide": {
+    "primary": "2 door under bench commercial fridge",
+    "supporting": [
+      "commercial under bench fridges",
+      "2 door under counter fridge",
+      "2 door bar fridges",
+      "2 door beverage fridge"
+    ]
+  },
+  "man-cave-fridges-guide": {
+    "primary": "man cave fridges",
+    "supporting": [
+      "man cave refrigerator",
+      "beer fridges",
+      "bar cooler",
+      "mini fridge vintage"
+    ]
   }
 }
