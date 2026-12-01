@@ -66,7 +66,7 @@ export const PLAN_POSTS_17: BlogPost[] = [
       "- Choose the 89 litre SK86 for under bench fitting and 96 cans.",
       "- Check the noise rating if the fridge will sit in a lounge: 38 dB is the quietest.",
       "- Measure the space and add the ventilation clearance in the product notes.",
-      "Our [bar refrigerator sizes guide](/bar-refrigerator-sizes-guide) compares every size band, and you can sort every fridge by price in the [shop](/shop).",
+      "Our [bar fridge dimensions guide](/bar-fridge-dimensions-guide) compares every size band, and you can sort every fridge by price in the [shop](/shop).",
       "## Pay with crypto and take 10% off",
       "Paying with a cryptocurrency takes 10% off the price. On the models above, that works out as follows:",
       "- Schmick SK68L-SS: $600 becomes $540.00.",

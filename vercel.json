@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/bar-refrigerator-sizes-guide",
+      "destination": "/bar-fridge-dimensions-guide",
+      "permanent": true
+    },
+    {
       "source": "/retro-bar-fridge-guide",
       "destination": "/retro-bar-fridge-for-sale-guide",
       "permanent": true

@@ -545,7 +545,7 @@ export const HomePage: React.FC = () => {
                 activeTab === 'freezers' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-600 hover:text-slate-900'
               }`}
             >
-              Bar Freezers & Chests
+              Bar Freezers
             </button>
           </div>
         </div>
@@ -832,9 +832,9 @@ export const HomePage: React.FC = () => {
               </p>
             </div>
             <div>
-              <h4 className="font-bold text-slate-900 text-xs mb-1">Commercial Bar Freezers & Deep Chest Freezers For Sale</h4>
+              <h4 className="font-bold text-slate-900 text-xs mb-1">Bar Freezers for Ice and Frozen Drinks</h4>
               <p>
-                In addition to beverage coolers, we stock specialized <strong>bar freezer for sale</strong> models and heavy-duty <strong>chest freezer for sale</strong> units. With sub-zero pulldown temperatures to -24°C, they keep glassware iced and party supplies preserved even during intense Australian summer heatwaves.
+                Alongside our beverage fridges, we stock 7 bar and upright freezers from $427, including compact under bench, glass door and built-in upright models. They suit ice and frozen mixers. Browse the bar freezers category to compare sizes and noise.
               </p>
             </div>
           </div>

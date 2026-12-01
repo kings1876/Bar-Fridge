@@ -30,9 +30,7 @@ export const Footer: React.FC = () => {
     'freezers for sale',
     'hisense bar fridge',
     'freezers in sale',
-    'chest freezer for sale',
-    'electrolux fridges',
-    'buy chest freezer'
+    'electrolux fridges'
   ];
 
   return (
@@ -102,7 +100,7 @@ export const Footer: React.FC = () => {
             </div>
 
             <p className="text-xs leading-relaxed text-slate-400">
-              Founded on 17 May 2018 in Australia, Bar Fridges For Sale is an authorized commercial stockist providing heavy-duty alfresco outdoor fridges, back-bar display chillers, wine cooling centers, and deep chest freezers engineered for extreme ambient temperatures.
+              Founded on 17 May 2018 in Australia, Bar Fridges For Sale is an authorized commercial stockist providing heavy-duty alfresco outdoor fridges, back-bar display chillers, wine cooling centers, and bar freezers engineered for extreme ambient temperatures.
             </p>
 
             <div className="space-y-2 text-xs text-slate-300">

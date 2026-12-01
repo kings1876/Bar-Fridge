@@ -17,8 +17,7 @@ const GUIDES: { label: string; path: string }[] = [
   { label: 'Beer fridge guide', path: '/beer-fridge-guide' },
   { label: 'Lockable bar fridge guide', path: '/lockable-bar-fridge-guide' },
   { label: 'Slimline bar fridge guide', path: '/slimline-bar-fridge-guide' },
-  { label: 'Small bar freezer guide', path: '/small-bar-freezer-guide' },
-  { label: 'Bar refrigerator sizes guide', path: '/bar-refrigerator-sizes-guide' }
+  { label: 'Small bar freezer guide', path: '/small-bar-freezer-guide' }
 ];
 
 /** Buying overview shown under the full product list (no category selected). */

@@ -200,7 +200,7 @@ export const PLAN_POSTS_8: BlogPost[] = [
       "- A summer barbecue crowd: 85 to 110 cans, about 65 to 70 litres. See our [70L bar fridge guide](/70l-bar-fridge-guide).",
       "- A full Christmas or New Year party: 132 to 140 cans, about 120 to 130 litres.",
       "- A big gathering or a venue: 240 cans or more from a [double or triple door fridge](/category/double-triple-door).",
-      "If you are between sizes, go up one. Our [bar refrigerator sizes guide](/bar-refrigerator-sizes-guide) lists the real dimensions for each band.",
+      "If you are between sizes, go up one. Our [bar fridge dimensions guide](/bar-fridge-dimensions-guide) lists the real dimensions for each band.",
       "## Step 4: choose a model for summer heat",
       "A fridge works harder in a hot room, so the climate rating matters most in summer. 143 of our fridges are tropical rated, which means they are built to keep cool in warm Australian conditions. Look for the tropical rating on the product page, and leave the ventilation gap clear so the compressor can breathe. If the fridge goes on a patio, choose from the [alfresco and outdoor category](/category/alfresco-outdoor), and read our [outdoor refrigerator cabinet guide](/outdoor-refrigerator-cabinet-guide) first.",
       "## Step 5: a gift that is easy to say yes to",

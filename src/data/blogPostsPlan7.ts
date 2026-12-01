@@ -50,7 +50,7 @@ export const PLAN_POSTS_7: BlogPost[] = [
       "- A home bar: 70 litres, about 85 cans. See the [70L bar fridge guide](/70l-bar-fridge-guide).",
       "- A family that entertains: 120 to 130 litres, about 132 to 140 cans.",
       "- A party space or small venue: a [double or triple door fridge](/category/double-triple-door).",
-      "Our [bar refrigerator sizes guide](/bar-refrigerator-sizes-guide) lists the real dimensions for every size band.",
+      "Our [bar fridge dimensions guide](/bar-fridge-dimensions-guide) lists the real dimensions for every size band.",
       "## Step 4: wine fridges on sale need a zone check",
       "Wine fridges on sale are popular in the Black Friday window, because people buy for Christmas entertaining. The key check is the number of zones. A single zone fridge holds one temperature, while a dual zone fridge keeps wine and beer at different temperatures. Our dual zone range starts at the [Schmick JC132D](/schmick-jc132d-122l), a 122 litre under bench model for $800, and runs up to the [Schmick BD425W](/schmick-bd425w-405l), a 405 litre wine only cabinet for $2,177. The [Schmick JC190-GG](/schmick-jc190-gg-190l) is a 190 litre dual zone fridge for wine and beer at $1,800. Browse the [under bench dual zone range](/category/wine-dual-zone/under-bench-dual-zone) if you want a fridge that fits below a bench, and read our [wine fridges for sale guide](/wine-fridges-for-sale-australia-guide) for the full comparison.",
       "## Step 5: check the terms before you check out",

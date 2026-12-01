@@ -333,12 +333,6 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
     description:
       'What is a fair small refrigerator price? See what 61 mini bar fridges cost from $297, by budget, with real can counts and ratings. Free shipping Australia-wide.'
   },
-  'bar-refrigerator-sizes-guide': {
-    keyword: 'bar refrigerator sizes',
-    title: 'Bar Refrigerator Sizes: Dimensions and Can Counts',
-    description:
-      'Bar refrigerator sizes explained: real widths, heights and can counts from 23 to 737 litres, plus slim and tall options, to find the right size for your space.'
-  },
   'beer-and-wine-fridge-guide': {
     keyword: 'beer wine fridges',
     title: 'Beer Wine Fridges: One Dual Zone or Two Fridges?',
@@ -391,7 +385,7 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
     keyword: 'bar fridge dimensions',
     title: 'Bar Fridge Dimensions: Standard Width, Height and Depth',
     description:
-      'Real bar fridge dimensions by size, from 23 litre minis to triple door units, with width, depth and height ranges and tips for measuring your space.'
+      'Bar fridge dimensions and bar refrigerator sizes by litres and cans, from 23 litre minis to triple door units, with width, depth and height ranges.'
   },
   'stainless-steel-bar-fridge-guide': {
     keyword: 'stainless steel bar fridge',

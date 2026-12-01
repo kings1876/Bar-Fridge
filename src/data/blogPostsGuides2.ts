@@ -117,7 +117,7 @@ export const GUIDE_POSTS_2: BlogPost[] = [
       '- 46 litres (about 38 cans): the most common mini size, with 18 models and many retro and branded designs.',
       '- 50 litres (about 38 cans): the [Schmick HUS-SC50AB](/schmick-hus-sc50ab-50l) is a glass door model with a lockable door.',
       '- 68 to 70 litres (about 68 to 85 cans): the [Schmick HUS-SC70-B](/schmick-hus-sc70-b-70l) is a tropical rated 70 litre glass door model.',
-      '## Dimensions at a glance',
+      '## Mini fridge sizes at a glance',
       'Exterior sizes by litre size, from the product specifications (single door category):',
       '| Size | Models | Width x depth x height (mm) | Cans | Noise | Stars | Price |',
       '| 23 litre | 1 | 350 x 425 x 500 | 20 | 41 dB | 10 | $597 |',

@@ -35,7 +35,7 @@ export const PLAN_POSTS_16: BlogPost[] = [
       "| Party bar | Schmick SK245-SD | 870 x 586 x 875 | 300 cans | $1,767 |",
       "| Covered outdoor bar | Rhino GSP1H-SS | 600 x 500 x 865 | 140 cans | $2,057 |",
       "## A fridge for a bar: start with the space",
-      "Every good bar plan starts with a tape measure. A fridge for a bar run has to fit the width, the height under the bench and the depth, and it needs breathing room. Measure the opening at its tightest point, add the ventilation clearance listed on the product page, and allow for the door to open. Our [bar fridge dimensions guide](/bar-fridge-dimensions-guide) lists real sizes by band, and the [bar refrigerator sizes guide](/bar-refrigerator-sizes-guide) shows can counts.",
+      "Every good bar plan starts with a tape measure. A fridge for a bar run has to fit the width, the height under the bench and the depth, and it needs breathing room. Measure the opening at its tightest point, add the ventilation clearance listed on the product page, and allow for the door to open. Our [bar fridge dimensions guide](/bar-fridge-dimensions-guide) lists real sizes by band and shows can counts.",
       "## Under counter fridge for bar use: the 89 and 121 litre models",
       "An under counter fridge for bar use must be front venting, so it can sit in joinery, and short enough for the bench. Two Schmick families fit:",
       "- [Schmick SK86R-SD](/schmick-sk86r-sd-89l): 89 litres, a solid stainless door, 495 x 570 x 650 mm, holds 96 cans at 40 dB, rated 6 stars, $997.",

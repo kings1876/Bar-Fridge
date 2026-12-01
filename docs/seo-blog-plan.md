@@ -130,3 +130,9 @@ bar-refrigerator-sizes-guide (primary: bar refrigerator sizes, informational ban
 ## Published ahead of calendar (30 Nov 2026)
 
 - Two transactional posts: 2-door-under-bench-commercial-fridge-guide (14 twin door fridges 850 mm or less, grouped by height 800/840/875 mm; written from a real WA customer height limit) and man-cave-fridges-guide (budget ladder, tropical rated garage picks, freezer for ice). Each has a quick answer, a table, a hero and 4 to 5 inline product images under 100 KB.
+
+## Keyword consolidation (1 Dec 2026)
+
+- Merged bar-refrigerator-sizes-guide into bar-fridge-dimensions-guide (301 in vercel.json). Semrush showed 8 URLs ranking for "bar refrigerator dimensions" and both guides ranking for "refrig sizes". The dimensions guide now carries the size-measurement and which-size sections, and every internal link to the old page points at it. Renamed the mini guide H2 away from "Dimensions at a glance".
+- Removed chest freezer claims (homepage block, homepage tab label, footer keyword chips and about line): the range has bar and upright freezers only, rated -15 to -18 C. Homepage no longer pushes "bar freezer for sale"; the bar freezers category owns it.
+- Still open: homepage title targets "Outdoor Bar Fridge" while the buyer guide owns it; footer keyword chips still name brands we do not sell (hisense, electrolux); the legacy comparison post has a named author persona.
