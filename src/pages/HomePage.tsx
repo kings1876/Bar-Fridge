@@ -189,7 +189,7 @@ export const HomePage: React.FC = () => {
               {/* Trust Badge with Active Slide Tag */}
               <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900/90 border border-sky-400/50 text-sky-300 text-xs font-bold shadow-lg">
                 <ThermometerSnowflake className="w-4 h-4 text-sky-400 shrink-0" />
-                <span>Engineered for 43°C Aussie Summer Heat</span>
+                <span>Tropical Rated for Aussie Summer Heat</span>
                 <span className="hidden sm:inline text-slate-500">•</span>
                 <span className="text-amber-300 font-semibold">{activeSlideData.tag}</span>
               </div>
