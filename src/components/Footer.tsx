@@ -28,9 +28,7 @@ export const Footer: React.FC = () => {
     'bar refrigerator price',
     'buy bar fridge',
     'freezers for sale',
-    'hisense bar fridge',
-    'freezers in sale',
-    'electrolux fridges'
+    'freezers in sale'
   ];
 
   return (

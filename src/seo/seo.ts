@@ -497,17 +497,17 @@ const STATIC: Record<string, { title: string; description: string; h1: string; k
 };
 
 const HOME: SeoMeta = {
-  title: 'Outdoor Bar Fridge Australia | Bar Fridges For Sale',
+  title: 'Schmick, Rhino & Cub Bar Fridges | Free Shipping Australia',
   description:
-    'Shop an outdoor bar fridge or alfresco bar fridge in Australia. Tropical-rated, glass door and commercial bar fridges for sale with free shipping.',
+    'Bar fridges from Schmick, Rhino and Cub: glass door, outdoor, under bench and commercial models, plus wine fridges and freezers. Free shipping, 2 year warranty.',
   canonical: abs('/'),
   image: abs(DEFAULT_IMAGE),
   robots: INDEX,
   ogType: 'website',
-  h1: 'Outdoor Bar Fridges: Alfresco & Commercial Bar Fridges For Sale',
-  keyword: 'outdoor bar fridge',
+  h1: 'Schmick, Rhino & Cub Bar Fridges: Glass Door, Alfresco & Commercial Models',
+  keyword: 'schmick bar fridges',
   lead:
-    'Buy an outdoor bar fridge built for Australian summers. Browse alfresco bar fridges, glass door and commercial bar fridges, wine and beverage fridges and bar freezers, shipped free across Australia.',
+    'Bar fridges from Schmick, Rhino and Cub for the home bar, the garage, the patio and the venue. Browse glass door and under bench fridges, tropical rated outdoor models, wine fridges and bar freezers, shipped free across Australia with a 2 year warranty.',
   jsonLd: [
     {
       '@context': 'https://schema.org',

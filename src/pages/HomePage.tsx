@@ -196,7 +196,7 @@ export const HomePage: React.FC = () => {
 
               {/* Main Headline with High Contrast Styling */}
               <h1 className="text-3xl sm:text-5xl lg:text-[3.25rem] font-black text-white tracking-tight leading-[1.12] drop-shadow-xl">
-                Premium Outdoor Bar Fridges: <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-300 via-cyan-200 to-sky-400">Alfresco & Commercial Bar Fridges For Sale</span>
+                Schmick, Rhino & Cub Bar Fridges: <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-300 via-cyan-200 to-sky-400">Glass Door, Alfresco & Commercial Models</span>
               </h1>
 
               {/* Subheading */}

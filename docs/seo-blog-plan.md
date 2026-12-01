@@ -136,3 +136,7 @@ bar-refrigerator-sizes-guide (primary: bar refrigerator sizes, informational ban
 - Merged bar-refrigerator-sizes-guide into bar-fridge-dimensions-guide (301 in vercel.json). Semrush showed 8 URLs ranking for "bar refrigerator dimensions" and both guides ranking for "refrig sizes". The dimensions guide now carries the size-measurement and which-size sections, and every internal link to the old page points at it. Renamed the mini guide H2 away from "Dimensions at a glance".
 - Removed chest freezer claims (homepage block, homepage tab label, footer keyword chips and about line): the range has bar and upright freezers only, rated -15 to -18 C. Homepage no longer pushes "bar freezer for sale"; the bar freezers category owns it.
 - Still open: homepage title targets "Outdoor Bar Fridge" while the buyer guide owns it; footer keyword chips still name brands we do not sell (hisense, electrolux); the legacy comparison post has a named author persona.
+
+## Homepage retarget, footer chips, authors (1 Dec 2026)
+
+- Homepage title, description, H1 (prerender and hero), keyword and lead now brand-led (Schmick, Rhino & Cub) instead of "outdoor bar fridge", which the buyer guide owns. Removed Hisense and Electrolux footer keyword chips (brands not sold). Replaced four invented author personas in src/data/blogPosts.ts with the team name. Still open: the hero pill says "Engineered for 43C Aussie Summer Heat" for the whole range, which the listings do not state per model.
