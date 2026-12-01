@@ -69,17 +69,6 @@ export const Navbar: React.FC = () => {
             <span className="flex flex-wrap items-center gap-x-2 gap-y-0.5 font-medium text-slate-200 min-w-0 max-w-full">
               <ShieldCheck className="w-3.5 h-3.5 text-rose-400 shrink-0" aria-hidden="true" />
               <span className="sm:whitespace-nowrap">Bar Fridges for Sale (FRIDGI)</span>
-              <span className="text-slate-600" aria-hidden="true">·</span>
-              <span className="whitespace-nowrap">ABN 50 024 804 820</span>
-              <a
-                href="https://abr.business.gov.au/ABN/View?abn=50024804820"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Verify on ABR: ABN 50 024 804 820, opens in a new tab"
-                className="font-bold text-rose-400 underline underline-offset-2 hover:text-rose-300 whitespace-nowrap"
-              >
-                Verify on ABR
-              </a>
             </span>
             <span className="text-slate-700 hidden sm:inline">•</span>
             <span className="hidden sm:flex items-center gap-1.5 text-sky-300 whitespace-nowrap">

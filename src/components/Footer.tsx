@@ -216,11 +216,7 @@ export const Footer: React.FC = () => {
               <li>
                 <NavLink page="terms" className="hover:text-sky-400">Terms of Service</NavLink>
               </li>
-              <li className="pt-2 text-slate-400">
-                <span className="block text-[11px] text-slate-500">Australian Business Number</span>
-                <span className="font-mono text-slate-300">ABN: 50 024 804 820</span>
-              </li>
-              <li className="text-[11px] text-emerald-400 flex items-center gap-1">
+              <li className="pt-2 text-[11px] text-emerald-400 flex items-center gap-1">
                 <CheckCircle2 className="w-3.5 h-3.5" />
                 <span>Authorized Commercial Stockist</span>
               </li>
