@@ -47,3 +47,4 @@ Words = article body (H1 to footer) on the built page.
 | outdoor-fridge-freezer-guide | outdoor fridge freezer | outdoor fridge and freezer, outdoor refrigerator and freezer, outdoor refrigerator with freezer, outdoor freezer | 1,289 |
 | 2-door-under-bench-commercial-fridge-guide | 2 door under bench commercial fridge | commercial under bench fridges, 2 door under counter fridge, 2 door bar fridges, 2 door beverage fridge | 1,287 |
 | man-cave-fridges-guide | man cave fridges | man cave refrigerator, beer fridges, bar cooler, mini fridge vintage | 1,224 |
+| display-fridges-for-sale-guide | display fridges for sale | glass door fridges for sale, beverage fridge for sale, fridge for beverage, glass door drink cooler | 1,398 |

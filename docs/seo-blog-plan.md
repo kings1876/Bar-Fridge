@@ -140,3 +140,7 @@ bar-refrigerator-sizes-guide (primary: bar refrigerator sizes, informational ban
 ## Homepage retarget, footer chips, authors (1 Dec 2026)
 
 - Homepage title, description, H1 (prerender and hero), keyword and lead now brand-led (Schmick, Rhino & Cub) instead of "outdoor bar fridge", which the buyer guide owns. Removed Hisense and Electrolux footer keyword chips (brands not sold). Replaced four invented author personas in src/data/blogPosts.ts with the team name. Still open: the hero pill says "Engineered for 43C Aussie Summer Heat" for the whole range, which the listings do not state per model.
+
+## Published ahead of calendar (8 Dec 2026)
+
+- One transactional post: display-fridges-for-sale-guide (shops, cafes, offices and bars; only models whose listings say glass are called glass door; glass feature counts from the listings). Quick answer, table by venue, hero and 5 inline product images under 100 KB.

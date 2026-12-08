@@ -266,7 +266,8 @@ export const BLOG_SLUG_BY_ID: Record<string, string> = {
   "freezers-for-sale-perth-guide": "freezers-for-sale-perth-guide",
   "outdoor-fridge-freezer-guide": "outdoor-fridge-freezer-guide",
   "2-door-under-bench-commercial-fridge-guide": "2-door-under-bench-commercial-fridge-guide",
-  "man-cave-fridges-guide": "man-cave-fridges-guide"
+  "man-cave-fridges-guide": "man-cave-fridges-guide",
+  "display-fridges-for-sale-guide": "display-fridges-for-sale-guide"
 };
 
 export interface BlogCard {
@@ -853,6 +854,15 @@ export const BLOG_CARDS: BlogCard[] = [
     "title": "Man Cave Fridges: Branded and Retro Fridges From $297",
     "excerpt": "Building a man cave? Compare branded, retro and tropical rated fridges from $297, plus a freezer for the ice, with real sizes and prices. Free shipping.",
     "image": "/images/products/schmick-rf-42-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "display-fridges-for-sale-guide",
+    "slug": "display-fridges-for-sale-guide",
+    "title": "Display Fridges for Sale: Glass Door Models From $377",
+    "excerpt": "Looking for display fridges for sale? Compare lockable, heated glass and twin door models for a shop, cafe, office or bar, from $377, with real sizes. Free shipping.",
+    "image": "/images/products/schmick-hus-sc88-ss-1.webp",
     "category": "Buying Guides",
     "readTime": "8 min read"
   }

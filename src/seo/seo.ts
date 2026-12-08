@@ -207,6 +207,12 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
     description:
       'Buying an outdoor bar fridge? Compare 11 weatherproof and marine grade stainless models from $2,057, plus covered patio fridges from $397. Free shipping.'
   },
+  'display-fridges-for-sale-guide': {
+    keyword: 'display fridges for sale',
+    title: 'Display Fridges for Sale: Glass Door Models From $377',
+    description:
+      'Display fridges for sale for shops, cafes, offices and bars: lockable, heated glass and twin door models from $377. Free shipping, 2 year warranty.'
+  },
   '2-door-under-bench-commercial-fridge-guide': {
     keyword: '2 door under bench commercial fridge',
     title: '2 Door Under Bench Commercial Fridge: 800 to 875 mm',

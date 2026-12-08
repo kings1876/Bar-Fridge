@@ -376,5 +376,14 @@
       "bar cooler",
       "mini fridge vintage"
     ]
+  },
+  "display-fridges-for-sale-guide": {
+    "primary": "display fridges for sale",
+    "supporting": [
+      "glass door fridges for sale",
+      "beverage fridge for sale",
+      "fridge for beverage",
+      "glass door drink cooler"
+    ]
   }
 }
