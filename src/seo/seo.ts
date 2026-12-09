@@ -213,6 +213,12 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
     description:
       'Display fridges for sale for shops, cafes, offices and bars: lockable, heated glass and twin door models from $377. Free shipping, 2 year warranty.'
   },
+  'bev-fridge-guide': {
+    keyword: 'bev fridge',
+    title: 'Bev Fridge: What It Is and How to Choose One',
+    description:
+      'What is a bev fridge? Compare glass and solid door, outdoor and dual zone models with real temperatures, sizes and prices from $297. Free shipping.'
+  },
   '2-door-under-bench-commercial-fridge-guide': {
     keyword: '2 door under bench commercial fridge',
     title: '2 Door Under Bench Commercial Fridge: 800 to 875 mm',

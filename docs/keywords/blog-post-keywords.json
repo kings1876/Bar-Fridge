@@ -385,5 +385,14 @@
       "fridge for beverage",
       "glass door drink cooler"
     ]
+  },
+  "bev-fridge-guide": {
+    "primary": "bev fridge",
+    "supporting": [
+      "beverage fridge benefits",
+      "drinks refrigerator",
+      "see through fridge",
+      "fridge with glass door"
+    ]
   }
 }

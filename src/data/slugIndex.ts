@@ -267,7 +267,8 @@ export const BLOG_SLUG_BY_ID: Record<string, string> = {
   "outdoor-fridge-freezer-guide": "outdoor-fridge-freezer-guide",
   "2-door-under-bench-commercial-fridge-guide": "2-door-under-bench-commercial-fridge-guide",
   "man-cave-fridges-guide": "man-cave-fridges-guide",
-  "display-fridges-for-sale-guide": "display-fridges-for-sale-guide"
+  "display-fridges-for-sale-guide": "display-fridges-for-sale-guide",
+  "bev-fridge-guide": "bev-fridge-guide"
 };
 
 export interface BlogCard {
@@ -863,6 +864,15 @@ export const BLOG_CARDS: BlogCard[] = [
     "title": "Display Fridges for Sale: Glass Door Models From $377",
     "excerpt": "Looking for display fridges for sale? Compare lockable, heated glass and twin door models for a shop, cafe, office or bar, from $377, with real sizes. Free shipping.",
     "image": "/images/products/schmick-hus-sc88-ss-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "bev-fridge-guide",
+    "slug": "bev-fridge-guide",
+    "title": "Bev Fridge: What It Is and How to Choose One",
+    "excerpt": "What is a bev fridge, and how is it different from a bar fridge, mini fridge or wine fridge? Real temperatures, sizes and prices from $297, with a simple way to choose.",
+    "image": "/images/products/schmick-hus-sc70-b-1.webp",
     "category": "Buying Guides",
     "readTime": "8 min read"
   }
