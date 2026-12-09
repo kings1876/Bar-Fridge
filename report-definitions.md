@@ -2,7 +2,7 @@
 
 ### Blog post report
 Created:   2026-11-28
-Last run:  2026-12-08
+Last run:  2026-12-09
 Cadence:   after every blog batch
 
 Metrics:   per post: full URL, publish date, primary keyword, all supporting keywords (with searches per month and KD from docs/keywords CSVs), body word count, hero plus inline image count, category/shop/product link counts, quote form and order cards present.

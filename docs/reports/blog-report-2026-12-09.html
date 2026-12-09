@@ -1,0 +1,124 @@
+<title>Blog Batch 9 December</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: ledger-style report. Findings first, then the post table, then submissions. Cool slate neutrals, one teal accent. */
+:root {
+  --bg: #f3f5f7;
+  --surface: #ffffff;
+  --ink: #16212b;
+  --muted: #5a6b7a;
+  --line: #dbe2e8;
+  --accent: #0f766e;
+  --accent-soft: #dff1ee;
+  --good: #1b7f4b;
+  --good-soft: #def3e6;
+  --warn: #9a6200;
+  --warn-soft: #fbefd2;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f171e; --surface: #17222b; --ink: #e6edf2; --muted: #9bacba; --line: #2a3945;
+    --accent: #4fd1c5; --accent-soft: #123a38; --good: #5fd08f; --good-soft: #13351f; --warn: #f0b84a; --warn-soft: #3a2c0c;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f171e; --surface: #17222b; --ink: #e6edf2; --muted: #9bacba; --line: #2a3945;
+  --accent: #4fd1c5; --accent-soft: #123a38; --good: #5fd08f; --good-soft: #13351f; --warn: #f0b84a; --warn-soft: #3a2c0c;
+  color-scheme: dark;
+}
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.5; padding-block: 28px 48px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.wrap { max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+h1 { font-size: 1.6rem; line-height: 1.2; margin: 0; font-weight: 600; text-wrap: balance; }
+h2 { font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; font-weight: 600; }
+.sub { color: var(--muted); margin: 4px 0 0; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.tile { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; min-width: 0; }
+.tile .k { font-size: 0.75rem; color: var(--muted); }
+.tile .v { font-family: var(--font-mono); font-size: 1.7rem; font-weight: 500; font-variant-numeric: tabular-nums; margin-top: 2px; }
+.tile .c { font-size: 0.78rem; color: var(--muted); margin-top: 2px; }
+.tile .v.na { color: var(--muted); }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; min-width: 0; }
+.finds { margin: 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: 8px; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 760px; font-size: 0.9rem; }
+th { text-align: left; font-weight: 600; color: var(--muted); font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.06em; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+td { padding: 12px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+td.num, th.num { text-align: right; font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+a { color: var(--accent); word-break: break-all; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.chip { font-size: 0.78rem; border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; background: var(--bg); white-space: nowrap; }
+.chip b { font-family: var(--font-mono); font-weight: 500; color: var(--muted); margin-left: 4px; }
+.primary { background: var(--accent-soft); border-color: transparent; font-weight: 600; }
+.pill { display: inline-block; font-size: 0.74rem; font-weight: 600; border-radius: 999px; padding: 2px 10px; }
+.pill.good { background: var(--good-soft); color: var(--good); }
+.pill.warn { background: var(--warn-soft); color: var(--warn); }
+.foot { color: var(--muted); font-size: 0.8rem; }
+@media (prefers-reduced-motion: no-preference) { .tile { transition: border-color .15s; } .tile:hover { border-color: var(--accent); } }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Blog post, 9 December 2026</h1>
+    <p class="sub">barfridgesforsale.com.au: one informational post, "Bev Fridge: What It Is and How to Choose One", published and submitted to Google and Bing.</p>
+  </header>
+
+  <section class="tiles" aria-label="Headline numbers">
+    <div class="tile"><div class="k">Posts published</div><div class="v">1</div><div class="c">Bev fridge guide</div></div>
+    <div class="tile"><div class="k">Keywords targeted</div><div class="v">5</div><div class="c">1 primary, 4 supporting</div></div>
+    <div class="tile"><div class="k">Monthly searches covered</div><div class="v">770</div><div class="c">Semrush volumes</div></div>
+    <div class="tile"><div class="k">Clicks</div><div class="v na">n/a</div><div class="c">Search Console, Bing Webmaster</div></div>
+    <div class="tile"><div class="k">Leads</div><div class="v na">n/a</div><div class="c">Quote enquiries from this post</div></div>
+  </section>
+
+  <section class="panel" aria-labelledby="f">
+    <h2 id="f">What stands out</h2>
+    <ol class="finds">
+      <li>The primary "bev fridge" is the biggest keyword in this batch at 390 searches a month with difficulty 14, and the four supporting keywords add 380 more. The post explains the term and splits the range by type (compact, standard, twin door, outdoor, dual zone, freezer) in one table.</li>
+      <li>Every figure was checked against the catalogue before publishing. Three claims were corrected: tropical-rated count (141 fridges and freezers), glass-door can count (up to 175 on the 164 litre model, not all) and lockable models (four, from $417).</li>
+      <li>Google, Bing and IndexNow are all done, and Bing was signed in this time. Clicks and leads stay n/a until Search Console has data, in 2 to 3 weeks.</li>
+    </ol>
+  </section>
+
+  <section class="panel" aria-labelledby="p">
+    <h2 id="p">Post and keywords</h2>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Post and keywords</th><th class="num">Words</th><th class="num">Images</th><th class="num">Category links</th><th class="num">Shop links</th><th class="num">Clicks</th><th class="num">Leads</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>
+              <a href="https://www.barfridgesforsale.com.au/bev-fridge-guide">https://www.barfridgesforsale.com.au/bev-fridge-guide</a>
+              <div class="chips"><span class="chip primary">bev fridge<b>390</b></span><span class="chip">beverage fridge benefits<b>30</b></span><span class="chip">drinks refrigerator<b>90</b></span><span class="chip">see through fridge<b>90</b></span><span class="chip">fridge with glass door<b>170</b></span></div>
+            </td>
+            <td class="num">1,431</td><td class="num">1 + 5</td><td class="num">11</td><td class="num">3</td><td class="num">n/a</td><td class="num">n/a</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="foot">Number beside each keyword: searches a month. Images: hero + inline product photos, each inline file under 100 KB. The post carries the free quote form and order cards for the products it names.</p>
+  </section>
+
+  <section class="panel" aria-labelledby="s">
+    <h2 id="s">Submissions</h2>
+    <div class="scroll">
+      <table style="min-width: 560px">
+        <thead><tr><th>Channel</th><th>Action</th><th>Result</th></tr></thead>
+        <tbody>
+          <tr><td>Google Search Console</td><td>Sitemap resubmitted</td><td><span class="pill good">Done</span> new URL already discovered</td></tr>
+          <tr><td>Google Search Console</td><td>Indexing requested for the new post</td><td><span class="pill good">Requested</span></td></tr>
+          <tr><td>Bing Webmaster Tools</td><td>Sitemap submitted</td><td><span class="pill good">Success</span></td></tr>
+          <tr><td>Bing Webmaster Tools</td><td>New post URL submitted</td><td><span class="pill good">Success</span></td></tr>
+          <tr><td>IndexNow</td><td>New URL sent after deploy (reaches Bing)</td><td><span class="pill good">HTTP 200</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <p class="foot">n/a: clicks and impressions (Search Console, Bing Webmaster Tools), leads (quote enquiries through the contact form), Semrush site score (audit not run). The post was published on the pull date, so none of these has data yet. Keyword volumes: docs/keywords CSVs.</p>
+</div>
