@@ -213,6 +213,12 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
     description:
       'Display fridges for sale for shops, cafes, offices and bars: lockable, heated glass and twin door models from $377. Free shipping, 2 year warranty.'
   },
+  'little-freezer-for-sale-guide': {
+    keyword: 'little freezer for sale',
+    title: 'Little Freezer for Sale: Compact Models From $427',
+    description:
+      'Little freezer for sale: five compact bar freezers from 36 to 96 litres, from $427, with real sizes and ratings. Free shipping, 2 year warranty.'
+  },
   'bev-fridge-guide': {
     keyword: 'bev fridge',
     title: 'Bev Fridge: What It Is and How to Choose One',

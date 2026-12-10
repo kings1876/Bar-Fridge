@@ -268,7 +268,8 @@ export const BLOG_SLUG_BY_ID: Record<string, string> = {
   "2-door-under-bench-commercial-fridge-guide": "2-door-under-bench-commercial-fridge-guide",
   "man-cave-fridges-guide": "man-cave-fridges-guide",
   "display-fridges-for-sale-guide": "display-fridges-for-sale-guide",
-  "bev-fridge-guide": "bev-fridge-guide"
+  "bev-fridge-guide": "bev-fridge-guide",
+  "little-freezer-for-sale-guide": "little-freezer-for-sale-guide"
 };
 
 export interface BlogCard {
@@ -873,6 +874,15 @@ export const BLOG_CARDS: BlogCard[] = [
     "title": "Bev Fridge: What It Is and How to Choose One",
     "excerpt": "What is a bev fridge, and how is it different from a bar fridge, mini fridge or wine fridge? Real temperatures, sizes and prices from $297, with a simple way to choose.",
     "image": "/images/products/schmick-hus-sc70-b-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "little-freezer-for-sale-guide",
+    "slug": "little-freezer-for-sale-guide",
+    "title": "Little Freezer for Sale: Compact Models From $427",
+    "excerpt": "Looking for a little freezer for sale? Compare five compact freezers from 36 to 96 litres, from $427, with real sizes, noise levels and ratings. Free shipping.",
+    "image": "/images/products/schmick-sd36-1.webp",
     "category": "Buying Guides",
     "readTime": "8 min read"
   }
