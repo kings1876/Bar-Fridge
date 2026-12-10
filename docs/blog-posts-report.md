@@ -49,3 +49,4 @@ Words = article body (H1 to footer) on the built page.
 | man-cave-fridges-guide | man cave fridges | man cave refrigerator, beer fridges, bar cooler, mini fridge vintage | 1,224 |
 | display-fridges-for-sale-guide | display fridges for sale | glass door fridges for sale, beverage fridge for sale, fridge for beverage, glass door drink cooler | 1,398 |
 | bev-fridge-guide | bev fridge | beverage fridge benefits, drinks refrigerator, see through fridge, fridge with glass door | 1,431 |
+| little-freezer-for-sale-guide | little freezer for sale | freezer sale, freezer sales, small freezers australia, small freezer australia | 1,405 |
