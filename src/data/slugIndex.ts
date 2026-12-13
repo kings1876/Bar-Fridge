@@ -269,7 +269,9 @@ export const BLOG_SLUG_BY_ID: Record<string, string> = {
   "man-cave-fridges-guide": "man-cave-fridges-guide",
   "display-fridges-for-sale-guide": "display-fridges-for-sale-guide",
   "bev-fridge-guide": "bev-fridge-guide",
-  "little-freezer-for-sale-guide": "little-freezer-for-sale-guide"
+  "little-freezer-for-sale-guide": "little-freezer-for-sale-guide",
+  "black-bar-refrigerator-guide": "black-bar-refrigerator-guide",
+  "wine-coolers-dual-zone-guide": "wine-coolers-dual-zone-guide"
 };
 
 export interface BlogCard {
@@ -883,6 +885,24 @@ export const BLOG_CARDS: BlogCard[] = [
     "title": "Little Freezer for Sale: Compact Models From $427",
     "excerpt": "Looking for a little freezer for sale? Compare five compact freezers from 36 to 96 litres, from $427, with real sizes, noise levels and ratings. Free shipping.",
     "image": "/images/products/schmick-sd36-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "black-bar-refrigerator-guide",
+    "slug": "black-bar-refrigerator-guide",
+    "title": "Black Bar Refrigerator: Models From $377, Free Shipping",
+    "excerpt": "Shopping for a black bar refrigerator? Compare mini, under bench, upright and twin door models from $377 with real sizes, noise levels and ratings. Free shipping.",
+    "image": "/images/products/schmick-hus-sc70-b-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "wine-coolers-dual-zone-guide",
+    "slug": "wine-coolers-dual-zone-guide",
+    "title": "Wine Coolers Dual Zone: Compare 8 Models From $800",
+    "excerpt": "Comparing wine coolers dual zone? See eight models from $800, from a 122 litre under bench fridge to a 405 litre upright, with bottle counts, sizes and ratings. Free shipping.",
+    "image": "/images/products/schmick-bd425w-1.webp",
     "category": "Buying Guides",
     "readTime": "8 min read"
   }

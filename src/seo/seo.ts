@@ -213,6 +213,18 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
     description:
       'Display fridges for sale for shops, cafes, offices and bars: lockable, heated glass and twin door models from $377. Free shipping, 2 year warranty.'
   },
+  'black-bar-refrigerator-guide': {
+    keyword: 'black bar refrigerator',
+    title: 'Black Bar Refrigerator: Models From $377, Free Shipping',
+    description:
+      'Black bar refrigerator models from $377: mini, glass door, under bench, upright and twin door, with real sizes and ratings. Free shipping, 2 year warranty.'
+  },
+  'wine-coolers-dual-zone-guide': {
+    keyword: 'wine coolers dual zone',
+    title: 'Wine Coolers Dual Zone: Compare 8 Models From $800',
+    description:
+      'Wine coolers dual zone compared: eight under bench and upright models from $800 with bottle counts, sizes and ratings. Free shipping, 2 year warranty.'
+  },
   'little-freezer-for-sale-guide': {
     keyword: 'little freezer for sale',
     title: 'Little Freezer for Sale: Compact Models From $427',

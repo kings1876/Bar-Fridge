@@ -403,5 +403,7 @@
       "small freezers australia",
       "small freezer australia"
     ]
-  }
+  },
+  "black-bar-refrigerator-guide": {"primary": "black bar refrigerator", "supporting": ["black fridges on sale", "black refrigerator for sale", "black bar fridge glass door", "black bar fridges"]},
+  "wine-coolers-dual-zone-guide": {"primary": "wine coolers dual zone", "supporting": ["wine fridge under counter", "wine fridge under bench", "wine cooler and beverage fridge", "wine and beer refrigerator"]}
 }
