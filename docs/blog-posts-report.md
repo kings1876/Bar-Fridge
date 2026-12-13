@@ -50,3 +50,5 @@ Words = article body (H1 to footer) on the built page.
 | display-fridges-for-sale-guide | display fridges for sale | glass door fridges for sale, beverage fridge for sale, fridge for beverage, glass door drink cooler | 1,398 |
 | bev-fridge-guide | bev fridge | beverage fridge benefits, drinks refrigerator, see through fridge, fridge with glass door | 1,431 |
 | little-freezer-for-sale-guide | little freezer for sale | freezer sale, freezer sales, small freezers australia, small freezer australia | 1,405 |
+| black-bar-refrigerator-guide | black bar refrigerator | black fridges on sale, black refrigerator for sale, black bar fridge glass door, black bar fridges | 1,278 |
+| wine-coolers-dual-zone-guide | wine coolers dual zone | wine fridge under counter, wine fridge under bench, wine cooler and beverage fridge, wine and beer refrigerator | 1,386 |
