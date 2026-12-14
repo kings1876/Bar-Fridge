@@ -41,6 +41,7 @@ export const GUIDE_POSTS_3: BlogPost[] = [
       '- [Schmick SK146R-SD](/schmick-sk146r-sd-164l), 164 litres: 550 x 586 x 875 mm.',
       '- [Rhino SG2H-B](/rhino-sg2h-b-208l), 208 litres: 900 x 500 x 840 mm.',
       '- [Rhino SG3H-B](/rhino-sg3h-b-330l), 330 litres: 1,350 x 500 x 840 mm.',
+      'More models to compare by size: the [Holden SC70-SS-GTSR-W1](/holden-sc70-ss-gtsr-w1-70l) and [Schmick BC70B-WC](/schmick-bc70b-wc-70l) at 70 litres, the [Schmick SK126R-B-HD](/schmick-sk126r-b-hd-132l) and [Schmick SK126R-HD](/schmick-sk126r-hd-132l) at 132 litres, the [Schmick SK146L-HD](/schmick-sk146l-hd-164l) at 164 litres, the [Schmick MSF230](/schmick-msf230-214l) at 214 litres, the [Schmick SK245-B-HD](/schmick-sk245-b-hd-274l) at 274 litres and the [Rhino SGT1L-BS](/rhino-sgt1l-bs-293l) at 293 litres. Buying in Western Australia? See our [bar fridges Perth guide](/bar-fridges-perth-guide).',
       '## Bar fridge height',
       'Under bench models are the shortest. Many glass door units in the 89 to 132 litre range stand 650 to 875 mm high, which is why they suit under bench fitting. Skinny upright models go the other way: the 160 litre uprights are about 1,880 mm high but only 390 mm wide. See our [slimline bar fridge guide](/slimline-bar-fridge-guide).',
       '## Bar fridge width',

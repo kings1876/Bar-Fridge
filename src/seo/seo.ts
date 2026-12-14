@@ -53,9 +53,9 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
   },
   'bar-fridge-vs-bar-freezer-comparison': {
     keyword: 'upright bar freezer',
-    title: 'Bar Fridge vs Upright Bar Freezer: Which Do You Need?',
+    title: 'Bar Fridge vs Bar Freezer: Which One Do You Need?',
     description:
-      'Bar fridge or upright bar freezer? Compare temperature range, storage, use cases and running costs to choose the right unit for your home bar or venue.'
+      'Bar fridge vs bar freezer: compare temperature, storage, upright and underbench options and running costs, then pick the right unit for your home bar or venue.'
   },
   'save-10-percent-bar-fridges-with-crypto': {
     keyword: 'bar fridge au',
@@ -173,9 +173,9 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
   },
   'black-fridges-for-sale-guide': {
     keyword: 'black fridges for sale',
-    title: 'Black Fridges for Sale: 37 Black Bar Fridges',
+    title: 'Black Fridge for Sale: 37 Models From $377, Free Shipping',
     description:
-      'Black fridges for sale: compare 37 black bar fridge models from $377 to $3,327, from compact glass door to triple door, with real sizes and free shipping.'
+      'Looking for a black fridge for sale? Compare 37 black bar fridges from $377 to $3,327, compact glass door to triple door, with real sizes and free shipping.'
   },
   'boxing-day-fridge-sale-checklist': {
     keyword: 'boxing day fridge sale',
@@ -395,9 +395,9 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
   },
   'lockable-bar-fridge-guide': {
     keyword: 'lockable bar fridge',
-    title: 'Lockable Bar Fridge: Which Models Have a Lock (AU)',
+    title: 'Lockable Bar Fridge: 4 Models With a Lock, 50L to 160L',
     description:
-      'Need a lockable bar fridge or a mini fridge with a lock? See where a lock helps, which of our models have a lockable door and how to pick a size.'
+      'Lockable bar fridge or mini fridge with a lock? 4 models from 50 to 160 litres, with sizes, noise and energy ratings, plus where a lock helps. Free shipping.'
   },
   'rhino-bar-fridge-guide': {
     keyword: 'rhino bar fridge',
@@ -413,9 +413,9 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
   },
   'bar-fridge-dimensions-guide': {
     keyword: 'bar fridge dimensions',
-    title: 'Bar Fridge Dimensions: Standard Width, Height and Depth',
+    title: 'Bar Fridge Dimensions: Typically 520 x 500 x 840 mm',
     description:
-      'Bar fridge dimensions and bar refrigerator sizes by litres and cans, from 23 litre minis to triple door units, with width, depth and height ranges.'
+      'Typical bar fridge dimensions are 520 mm wide, 500 mm deep and 840 mm high. See width, depth and height by litres, from 23L minis to triple door units.'
   },
   'stainless-steel-bar-fridge-guide': {
     keyword: 'stainless steel bar fridge',
