@@ -52,3 +52,5 @@ Words = article body (H1 to footer) on the built page.
 | little-freezer-for-sale-guide | little freezer for sale | freezer sale, freezer sales, small freezers australia, small freezer australia | 1,405 |
 | black-bar-refrigerator-guide | black bar refrigerator | black fridges on sale, black refrigerator for sale, black bar fridge glass door, black bar fridges | 1,278 |
 | wine-coolers-dual-zone-guide | wine coolers dual zone | wine fridge under counter, wine fridge under bench, wine cooler and beverage fridge, wine and beer refrigerator | 1,386 |
+| double-width-fridge-guide | double width fridge | two door refrigerator, two door glass fridge, stainless double door fridge, three door refrigerator | 1,332 |
+| undercounter-bar-refrigerator-guide | undercounter bar refrigerator | under bar fridge, underbar fridge, under counter wine cooler fridge, below counter fridge | 1,339 |
