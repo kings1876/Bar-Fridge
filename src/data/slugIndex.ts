@@ -271,7 +271,9 @@ export const BLOG_SLUG_BY_ID: Record<string, string> = {
   "bev-fridge-guide": "bev-fridge-guide",
   "little-freezer-for-sale-guide": "little-freezer-for-sale-guide",
   "black-bar-refrigerator-guide": "black-bar-refrigerator-guide",
-  "wine-coolers-dual-zone-guide": "wine-coolers-dual-zone-guide"
+  "wine-coolers-dual-zone-guide": "wine-coolers-dual-zone-guide",
+  "double-width-fridge-guide": "double-width-fridge-guide",
+  "undercounter-bar-refrigerator-guide": "undercounter-bar-refrigerator-guide"
 };
 
 export interface BlogCard {
@@ -903,6 +905,24 @@ export const BLOG_CARDS: BlogCard[] = [
     "title": "Wine Coolers Dual Zone: Compare 8 Models From $800",
     "excerpt": "Comparing wine coolers dual zone? See eight models from $800, from a 122 litre under bench fridge to a 405 litre upright, with bottle counts, sizes and ratings. Free shipping.",
     "image": "/images/products/schmick-bd425w-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "double-width-fridge-guide",
+    "slug": "double-width-fridge-guide",
+    "title": "Double Width Fridge: Twin Door Models From $1,527",
+    "excerpt": "Looking for a double width fridge? Compare twin door models 870 to 900 mm wide and triple door models 1,350 mm wide, from $1,527, with real sizes, can counts and ratings. Free shipping.",
+    "image": "/images/products/schmick-sk246-sd-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "undercounter-bar-refrigerator-guide",
+    "slug": "undercounter-bar-refrigerator-guide",
+    "title": "Undercounter Bar Refrigerator: 42 Models From $800",
+    "excerpt": "Choosing an undercounter bar refrigerator? Compare 42 under bench and under counter models by height, from 650 to 875 mm, from $800, with real sizes and ratings. Free shipping.",
+    "image": "/images/products/schmick-sk126r-sd-1.webp",
     "category": "Buying Guides",
     "readTime": "8 min read"
   }

@@ -213,6 +213,18 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
     description:
       'Display fridges for sale for shops, cafes, offices and bars: lockable, heated glass and twin door models from $377. Free shipping, 2 year warranty.'
   },
+  'double-width-fridge-guide': {
+    keyword: 'double width fridge',
+    title: 'Double Width Fridge: Twin Door Models From $1,527',
+    description:
+      'Double width fridge models 870 to 900 mm wide from $1,527, plus triple door bars, with real sizes, can counts and ratings. Free shipping, 2 year warranty.'
+  },
+  'undercounter-bar-refrigerator-guide': {
+    keyword: 'undercounter bar refrigerator',
+    title: 'Undercounter Bar Refrigerator: 42 Models From $800',
+    description:
+      'Undercounter bar refrigerator guide: 42 under bench models from 650 to 875 mm tall, from $800, with sizes and ratings. Free shipping, 2 year warranty.'
+  },
   'black-bar-refrigerator-guide': {
     keyword: 'black bar refrigerator',
     title: 'Black Bar Refrigerator: Models From $377, Free Shipping',

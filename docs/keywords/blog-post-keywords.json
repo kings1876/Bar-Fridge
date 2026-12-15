@@ -405,5 +405,7 @@
     ]
   },
   "black-bar-refrigerator-guide": {"primary": "black bar refrigerator", "supporting": ["black fridges on sale", "black refrigerator for sale", "black bar fridge glass door", "black bar fridges"]},
-  "wine-coolers-dual-zone-guide": {"primary": "wine coolers dual zone", "supporting": ["wine fridge under counter", "wine fridge under bench", "wine cooler and beverage fridge", "wine and beer refrigerator"]}
+  "wine-coolers-dual-zone-guide": {"primary": "wine coolers dual zone", "supporting": ["wine fridge under counter", "wine fridge under bench", "wine cooler and beverage fridge", "wine and beer refrigerator"]},
+  "double-width-fridge-guide": {"primary": "double width fridge", "supporting": ["two door refrigerator", "two door glass fridge", "stainless double door fridge", "three door refrigerator"]},
+  "undercounter-bar-refrigerator-guide": {"primary": "undercounter bar refrigerator", "supporting": ["under bar fridge", "underbar fridge", "under counter wine cooler fridge", "below counter fridge"]}
 }
