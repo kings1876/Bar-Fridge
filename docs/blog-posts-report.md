@@ -54,3 +54,5 @@ Words = article body (H1 to footer) on the built page.
 | wine-coolers-dual-zone-guide | wine coolers dual zone | wine fridge under counter, wine fridge under bench, wine cooler and beverage fridge, wine and beer refrigerator | 1,386 |
 | double-width-fridge-guide | double width fridge | two door refrigerator, two door glass fridge, stainless double door fridge, three door refrigerator | 1,332 |
 | undercounter-bar-refrigerator-guide | undercounter bar refrigerator | under bar fridge, underbar fridge, under counter wine cooler fridge, below counter fridge | 1,339 |
+| refrigerator-boxing-day-sale-guide | refrigerator boxing day sale | boxing day fridge sales, boxing day sales fridge, boxing day sale fridge, new refrigerator price | 1,309 |
+| stainless-steel-fridge-guide | stainless steel fridge | stainless steel fridges, stainless refrigerator, stainless refrigerators, stainless steel bar refrigerator | 1,306 |
