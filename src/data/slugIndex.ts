@@ -273,7 +273,9 @@ export const BLOG_SLUG_BY_ID: Record<string, string> = {
   "black-bar-refrigerator-guide": "black-bar-refrigerator-guide",
   "wine-coolers-dual-zone-guide": "wine-coolers-dual-zone-guide",
   "double-width-fridge-guide": "double-width-fridge-guide",
-  "undercounter-bar-refrigerator-guide": "undercounter-bar-refrigerator-guide"
+  "undercounter-bar-refrigerator-guide": "undercounter-bar-refrigerator-guide",
+  "refrigerator-boxing-day-sale-guide": "refrigerator-boxing-day-sale-guide",
+  "stainless-steel-fridge-guide": "stainless-steel-fridge-guide"
 };
 
 export interface BlogCard {
@@ -923,6 +925,24 @@ export const BLOG_CARDS: BlogCard[] = [
     "title": "Undercounter Bar Refrigerator: 42 Models From $800",
     "excerpt": "Choosing an undercounter bar refrigerator? Compare 42 under bench and under counter models by height, from 650 to 875 mm, from $800, with real sizes and ratings. Free shipping.",
     "image": "/images/products/schmick-sk126r-sd-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "refrigerator-boxing-day-sale-guide",
+    "slug": "refrigerator-boxing-day-sale-guide",
+    "title": "Refrigerator Boxing Day Sale: Real Prices From $297",
+    "excerpt": "Shopping a refrigerator Boxing Day sale? See our real listed prices from $297 by budget, with free shipping across Australia and 10% off when you pay with crypto. No crossed-out prices.",
+    "image": "/images/products/schmick-hus-sc50b-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "stainless-steel-fridge-guide",
+    "slug": "stainless-steel-fridge-guide",
+    "title": "Stainless Steel Fridge: 32 Bar Models From $1,127",
+    "excerpt": "Choosing a stainless steel fridge? Compare 32 stainless bar models, from solid door under bench fridges at $1,127 to 3 door and alfresco models, with real sizes and ratings. Free shipping.",
+    "image": "/images/products/rhino-sg1r-sd-1.webp",
     "category": "Buying Guides",
     "readTime": "8 min read"
   }

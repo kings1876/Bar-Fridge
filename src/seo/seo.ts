@@ -213,6 +213,18 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
     description:
       'Display fridges for sale for shops, cafes, offices and bars: lockable, heated glass and twin door models from $377. Free shipping, 2 year warranty.'
   },
+  'refrigerator-boxing-day-sale-guide': {
+    keyword: 'refrigerator boxing day sale',
+    title: 'Refrigerator Boxing Day Sale: Real Prices From $297',
+    description:
+      'Refrigerator Boxing Day sale guide: our real listed prices from $297 by budget, free shipping across Australia and 10% off with crypto. No crossed-out prices.'
+  },
+  'stainless-steel-fridge-guide': {
+    keyword: 'stainless steel fridge',
+    title: 'Stainless Steel Fridge: 32 Bar Models From $1,127',
+    description:
+      'Stainless steel fridge guide: 32 solid door, glass door, twin, triple and alfresco bar models from $1,127, with sizes and ratings. Free shipping.'
+  },
   'double-width-fridge-guide': {
     keyword: 'double width fridge',
     title: 'Double Width Fridge: Twin Door Models From $1,527',
