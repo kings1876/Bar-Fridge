@@ -56,3 +56,5 @@ Words = article body (H1 to footer) on the built page.
 | undercounter-bar-refrigerator-guide | undercounter bar refrigerator | under bar fridge, underbar fridge, under counter wine cooler fridge, below counter fridge | 1,339 |
 | refrigerator-boxing-day-sale-guide | refrigerator boxing day sale | boxing day fridge sales, boxing day sales fridge, boxing day sale fridge, new refrigerator price | 1,309 |
 | stainless-steel-fridge-guide | stainless steel fridge | stainless steel fridges, stainless refrigerator, stainless refrigerators, stainless steel bar refrigerator | 1,306 |
+| buy-freezer-online-guide | buy freezer | freezers on sale, freezers sale, buy upright freezer, freezers upright for sale | 1,305 |
+| rhino-fridges-guide | rhino fridges | rhino fridge, rhino bar fridges, rhino bar fridge, commercial under bench fridges | 1,375 |
