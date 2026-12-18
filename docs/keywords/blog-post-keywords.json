@@ -409,5 +409,7 @@
   "double-width-fridge-guide": {"primary": "double width fridge", "supporting": ["two door refrigerator", "two door glass fridge", "stainless double door fridge", "three door refrigerator"]},
   "undercounter-bar-refrigerator-guide": {"primary": "undercounter bar refrigerator", "supporting": ["under bar fridge", "underbar fridge", "under counter wine cooler fridge", "below counter fridge"]},
   "refrigerator-boxing-day-sale-guide": {"primary": "refrigerator boxing day sale", "supporting": ["boxing day fridge sales", "boxing day sales fridge", "boxing day sale fridge", "new refrigerator price"]},
-  "stainless-steel-fridge-guide": {"primary": "stainless steel fridge", "supporting": ["stainless steel fridges", "stainless refrigerator", "stainless refrigerators", "stainless steel bar refrigerator"]}
+  "stainless-steel-fridge-guide": {"primary": "stainless steel fridge", "supporting": ["stainless steel fridges", "stainless refrigerator", "stainless refrigerators", "stainless steel bar refrigerator"]},
+  "buy-freezer-online-guide": {"primary": "buy freezer", "supporting": ["freezers on sale", "freezers sale", "buy upright freezer", "freezers upright for sale"]},
+  "rhino-fridges-guide": {"primary": "rhino fridges", "supporting": ["rhino fridge", "rhino bar fridges", "rhino bar fridge", "commercial under bench fridges"]}
 }

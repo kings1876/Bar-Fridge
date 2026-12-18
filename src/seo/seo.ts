@@ -213,6 +213,18 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
     description:
       'Display fridges for sale for shops, cafes, offices and bars: lockable, heated glass and twin door models from $377. Free shipping, 2 year warranty.'
   },
+  'buy-freezer-online-guide': {
+    keyword: 'buy freezer',
+    title: 'Buy Freezer Online: 7 Models From $427, Free Shipping',
+    description:
+      'Buy freezer online: seven bar and built-in upright freezers from 36 to 241 litres, from $427, with real sizes and ratings. Free shipping, 2 year warranty.'
+  },
+  'rhino-fridges-guide': {
+    keyword: 'rhino fridges',
+    title: 'Rhino Fridges: 37 Commercial Bar Models From $1,437',
+    description:
+      'Rhino fridges compared: 37 commercial bar models from $1,437, single, twin, triple, upright and alfresco, with sizes and ratings. Free shipping.'
+  },
   'refrigerator-boxing-day-sale-guide': {
     keyword: 'refrigerator boxing day sale',
     title: 'Refrigerator Boxing Day Sale: Real Prices From $297',

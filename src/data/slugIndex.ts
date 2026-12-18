@@ -275,7 +275,9 @@ export const BLOG_SLUG_BY_ID: Record<string, string> = {
   "double-width-fridge-guide": "double-width-fridge-guide",
   "undercounter-bar-refrigerator-guide": "undercounter-bar-refrigerator-guide",
   "refrigerator-boxing-day-sale-guide": "refrigerator-boxing-day-sale-guide",
-  "stainless-steel-fridge-guide": "stainless-steel-fridge-guide"
+  "stainless-steel-fridge-guide": "stainless-steel-fridge-guide",
+  "buy-freezer-online-guide": "buy-freezer-online-guide",
+  "rhino-fridges-guide": "rhino-fridges-guide"
 };
 
 export interface BlogCard {
@@ -943,6 +945,24 @@ export const BLOG_CARDS: BlogCard[] = [
     "title": "Stainless Steel Fridge: 32 Bar Models From $1,127",
     "excerpt": "Choosing a stainless steel fridge? Compare 32 stainless bar models, from solid door under bench fridges at $1,127 to 3 door and alfresco models, with real sizes and ratings. Free shipping.",
     "image": "/images/products/rhino-sg1r-sd-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "buy-freezer-online-guide",
+    "slug": "buy-freezer-online-guide",
+    "title": "Buy Freezer Online: 7 Models From $427, Free Shipping",
+    "excerpt": "Want to buy a freezer online? Compare seven bar and built-in upright freezers from 36 to 241 litres, from $427, with real sizes, noise and ratings. Free shipping across Australia.",
+    "image": "/images/products/schmick-msf230-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "rhino-fridges-guide",
+    "slug": "rhino-fridges-guide",
+    "title": "Rhino Fridges: 37 Commercial Bar Models From $1,437",
+    "excerpt": "Compare Rhino fridges: 37 commercial bar fridges from $1,437, single, twin, triple door, upright and alfresco models, with real sizes, can counts and ratings. Free shipping across Australia.",
+    "image": "/images/products/rhino-gsp1h-ss-1.webp",
     "category": "Buying Guides",
     "readTime": "8 min read"
   }
