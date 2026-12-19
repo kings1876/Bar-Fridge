@@ -213,6 +213,18 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
     description:
       'Display fridges for sale for shops, cafes, offices and bars: lockable, heated glass and twin door models from $377. Free shipping, 2 year warranty.'
   },
+  'bar-fridge-width-guide': {
+    keyword: 'bar fridge width',
+    title: 'Bar Fridge Width: Models From 350 to 1,350 mm',
+    description:
+      'Bar fridge width guide: 190 fridges sorted from 350 to 1,350 mm wide, with depth, height, can counts and prices from $297. Free shipping across Australia.'
+  },
+  'tall-slim-fridge-guide': {
+    keyword: 'tall slim fridge',
+    title: 'Tall Slim Fridge: 33 Upright Models From $1,000',
+    description:
+      'Tall slim fridge guide: 33 upright bar fridges 1,770 to 2,130 mm tall, from 390 mm wide and $1,000, with sizes and ratings. Free shipping, 2 year warranty.'
+  },
   'buy-freezer-online-guide': {
     keyword: 'buy freezer',
     title: 'Buy Freezer Online: 7 Models From $427, Free Shipping',

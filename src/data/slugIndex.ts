@@ -277,7 +277,9 @@ export const BLOG_SLUG_BY_ID: Record<string, string> = {
   "refrigerator-boxing-day-sale-guide": "refrigerator-boxing-day-sale-guide",
   "stainless-steel-fridge-guide": "stainless-steel-fridge-guide",
   "buy-freezer-online-guide": "buy-freezer-online-guide",
-  "rhino-fridges-guide": "rhino-fridges-guide"
+  "rhino-fridges-guide": "rhino-fridges-guide",
+  "bar-fridge-width-guide": "bar-fridge-width-guide",
+  "tall-slim-fridge-guide": "tall-slim-fridge-guide"
 };
 
 export interface BlogCard {
@@ -963,6 +965,24 @@ export const BLOG_CARDS: BlogCard[] = [
     "title": "Rhino Fridges: 37 Commercial Bar Models From $1,437",
     "excerpt": "Compare Rhino fridges: 37 commercial bar fridges from $1,437, single, twin, triple door, upright and alfresco models, with real sizes, can counts and ratings. Free shipping across Australia.",
     "image": "/images/products/rhino-gsp1h-ss-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "bar-fridge-width-guide",
+    "slug": "bar-fridge-width-guide",
+    "title": "Bar Fridge Width: Models From 350 to 1,350 mm",
+    "excerpt": "Checking bar fridge width before you buy? See 190 fridges sorted by width, from 350 mm to 1,350 mm, with depth, height, can counts and prices from $297. Free shipping across Australia.",
+    "image": "/images/products/dellcool-dw-sc25-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "tall-slim-fridge-guide",
+    "slug": "tall-slim-fridge-guide",
+    "title": "Tall Slim Fridge: 33 Upright Models From $1,000",
+    "excerpt": "Looking for a tall slim fridge? Compare 33 upright bar fridges, 1,770 to 2,130 mm tall, from 390 mm wide, from $1,000, with real sizes, can counts and ratings. Free shipping.",
+    "image": "/images/products/schmick-ss-p160fa-1.webp",
     "category": "Buying Guides",
     "readTime": "8 min read"
   }

@@ -411,5 +411,7 @@
   "refrigerator-boxing-day-sale-guide": {"primary": "refrigerator boxing day sale", "supporting": ["boxing day fridge sales", "boxing day sales fridge", "boxing day sale fridge", "new refrigerator price"]},
   "stainless-steel-fridge-guide": {"primary": "stainless steel fridge", "supporting": ["stainless steel fridges", "stainless refrigerator", "stainless refrigerators", "stainless steel bar refrigerator"]},
   "buy-freezer-online-guide": {"primary": "buy freezer", "supporting": ["freezers on sale", "freezers sale", "buy upright freezer", "freezers upright for sale"]},
-  "rhino-fridges-guide": {"primary": "rhino fridges", "supporting": ["rhino fridge", "rhino bar fridges", "rhino bar fridge", "commercial under bench fridges"]}
+  "rhino-fridges-guide": {"primary": "rhino fridges", "supporting": ["rhino fridge", "rhino bar fridges", "rhino bar fridge", "commercial under bench fridges"]},
+  "bar-fridge-width-guide": {"primary": "bar fridge width", "supporting": ["600mm wide fridge", "900mm wide fridge", "slim line fridge", "narrow depth fridge"]},
+  "tall-slim-fridge-guide": {"primary": "tall slim fridge", "supporting": ["tall and narrow refrigerator", "fridge tall and narrow", "standing fridge", "upright refrigerator"]}
 }
