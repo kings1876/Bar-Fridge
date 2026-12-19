@@ -58,3 +58,5 @@ Words = article body (H1 to footer) on the built page.
 | stainless-steel-fridge-guide | stainless steel fridge | stainless steel fridges, stainless refrigerator, stainless refrigerators, stainless steel bar refrigerator | 1,306 |
 | buy-freezer-online-guide | buy freezer | freezers on sale, freezers sale, buy upright freezer, freezers upright for sale | 1,305 |
 | rhino-fridges-guide | rhino fridges | rhino fridge, rhino bar fridges, rhino bar fridge, commercial under bench fridges | 1,375 |
+| bar-fridge-width-guide | bar fridge width | 600mm wide fridge, 900mm wide fridge, slim line fridge, narrow depth fridge | 1,401 |
+| tall-slim-fridge-guide | tall slim fridge | tall and narrow refrigerator, fridge tall and narrow, standing fridge, upright refrigerator | 1,301 |
