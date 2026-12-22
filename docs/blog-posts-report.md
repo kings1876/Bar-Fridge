@@ -60,3 +60,5 @@ Words = article body (H1 to footer) on the built page.
 | rhino-fridges-guide | rhino fridges | rhino fridge, rhino bar fridges, rhino bar fridge, commercial under bench fridges | 1,375 |
 | bar-fridge-width-guide | bar fridge width | 600mm wide fridge, 900mm wide fridge, slim line fridge, narrow depth fridge | 1,401 |
 | tall-slim-fridge-guide | tall slim fridge | tall and narrow refrigerator, fridge tall and narrow, standing fridge, upright refrigerator | 1,301 |
+| commercial-fridge-brisbane-guide | commercial fridge for sale brisbane | commercial bar refrigerator, commercial glass door bar fridge, fridges for sale brisbane, commercial bench fridge | 1,236 |
+| bar-fridges-sydney-guide | bar fridges sydney | small bar fridges, single bar fridge, outdoor kitchen bar fridge, outdoor bar fridges australia | 1,276 |
