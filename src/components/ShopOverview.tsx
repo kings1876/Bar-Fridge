@@ -17,7 +17,9 @@ const GUIDES: { label: string; path: string }[] = [
   { label: 'Beer fridge guide', path: '/beer-fridge-guide' },
   { label: 'Lockable bar fridge guide', path: '/lockable-bar-fridge-guide' },
   { label: 'Slimline bar fridge guide', path: '/slimline-bar-fridge-guide' },
-  { label: 'Small bar freezer guide', path: '/small-bar-freezer-guide' }
+  { label: 'Small bar freezer guide', path: '/small-bar-freezer-guide' },
+  { label: 'Black fridges for sale', path: '/black-fridges-for-sale-guide' },
+  { label: 'Retro bar fridges for sale', path: '/retro-bar-fridge-for-sale-guide' }
 ];
 
 /** Buying overview shown under the full product list (no category selected). */

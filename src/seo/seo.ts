@@ -83,7 +83,7 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
   },
   'beer-fridge-guide': {
     keyword: 'beer fridge',
-    title: 'Beer Fridge Guide: Best Temperature, Size & Models to Buy',
+    title: 'Beer Fridge: Best Temperature (2-5°C), Sizes & Models',
     description:
       'Choosing a beer fridge or drinks fridge? Compare bar fridges, beverage fridges and dual zone models, plus the best temperature for beer.'
   },
@@ -173,7 +173,7 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
   },
   'black-fridges-for-sale-guide': {
     keyword: 'black fridges for sale',
-    title: 'Black Fridge for Sale: 37 Models From $377, Free Shipping',
+    title: 'Black Fridge for Sale Australia: 37 Models From $377',
     description:
       'Looking for a black fridge for sale? Compare 37 black bar fridges from $377 to $3,327, compact glass door to triple door, with real sizes and free shipping.'
   },
@@ -443,7 +443,7 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
   },
   'lockable-bar-fridge-guide': {
     keyword: 'lockable bar fridge',
-    title: 'Lockable Bar Fridge: 4 Models With a Lock, 50L to 160L',
+    title: 'Lockable Bar Fridge for Sale: 4 Models, 50L-160L',
     description:
       'Lockable bar fridge or mini fridge with a lock? 4 models from 50 to 160 litres, with sizes, noise and energy ratings, plus where a lock helps. Free shipping.'
   },
@@ -461,7 +461,7 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
   },
   'bar-fridge-dimensions-guide': {
     keyword: 'bar fridge dimensions',
-    title: 'Bar Fridge Dimensions: Typically 520 x 500 x 840 mm',
+    title: 'Bar Fridge Dimensions & Sizes: Typically 520 x 500 x 840 mm',
     description:
       'Typical bar fridge dimensions are 520 mm wide, 500 mm deep and 840 mm high. See width, depth and height by litres, from 23L minis to triple door units.'
   },
