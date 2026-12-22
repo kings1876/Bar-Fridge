@@ -213,6 +213,18 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
     description:
       'Display fridges for sale for shops, cafes, offices and bars: lockable, heated glass and twin door models from $377. Free shipping, 2 year warranty.'
   },
+  'commercial-fridge-brisbane-guide': {
+    keyword: 'commercial fridge for sale brisbane',
+    title: 'Commercial Fridge for Sale Brisbane: Models From $857',
+    description:
+      'Commercial fridge for sale Brisbane: single, twin, triple door and upright models from $857, with sizes and ratings. Free shipping, 2 to 3 days to metro areas.'
+  },
+  'bar-fridges-sydney-guide': {
+    keyword: 'bar fridges sydney',
+    title: 'Bar Fridges Sydney: Home and Outdoor Models From $377',
+    description:
+      'Bar fridges Sydney homes and outdoor kitchens suit: mini, glass door, under bench and alfresco models from $377. Free shipping, 2 year warranty.'
+  },
   'bar-fridge-width-guide': {
     keyword: 'bar fridge width',
     title: 'Bar Fridge Width: Models From 350 to 1,350 mm',

@@ -413,5 +413,7 @@
   "buy-freezer-online-guide": {"primary": "buy freezer", "supporting": ["freezers on sale", "freezers sale", "buy upright freezer", "freezers upright for sale"]},
   "rhino-fridges-guide": {"primary": "rhino fridges", "supporting": ["rhino fridge", "rhino bar fridges", "rhino bar fridge", "commercial under bench fridges"]},
   "bar-fridge-width-guide": {"primary": "bar fridge width", "supporting": ["600mm wide fridge", "900mm wide fridge", "slim line fridge", "narrow depth fridge"]},
-  "tall-slim-fridge-guide": {"primary": "tall slim fridge", "supporting": ["tall and narrow refrigerator", "fridge tall and narrow", "standing fridge", "upright refrigerator"]}
+  "tall-slim-fridge-guide": {"primary": "tall slim fridge", "supporting": ["tall and narrow refrigerator", "fridge tall and narrow", "standing fridge", "upright refrigerator"]},
+  "commercial-fridge-brisbane-guide": {"primary": "commercial fridge for sale brisbane", "supporting": ["commercial bar refrigerator", "commercial glass door bar fridge", "fridges for sale brisbane", "commercial bench fridge"]},
+  "bar-fridges-sydney-guide": {"primary": "bar fridges sydney", "supporting": ["small bar fridges", "single bar fridge", "outdoor kitchen bar fridge", "outdoor bar fridges australia"]}
 }

@@ -279,7 +279,9 @@ export const BLOG_SLUG_BY_ID: Record<string, string> = {
   "buy-freezer-online-guide": "buy-freezer-online-guide",
   "rhino-fridges-guide": "rhino-fridges-guide",
   "bar-fridge-width-guide": "bar-fridge-width-guide",
-  "tall-slim-fridge-guide": "tall-slim-fridge-guide"
+  "tall-slim-fridge-guide": "tall-slim-fridge-guide",
+  "commercial-fridge-brisbane-guide": "commercial-fridge-brisbane-guide",
+  "bar-fridges-sydney-guide": "bar-fridges-sydney-guide"
 };
 
 export interface BlogCard {
@@ -983,6 +985,24 @@ export const BLOG_CARDS: BlogCard[] = [
     "title": "Tall Slim Fridge: 33 Upright Models From $1,000",
     "excerpt": "Looking for a tall slim fridge? Compare 33 upright bar fridges, 1,770 to 2,130 mm tall, from 390 mm wide, from $1,000, with real sizes, can counts and ratings. Free shipping.",
     "image": "/images/products/schmick-ss-p160fa-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "commercial-fridge-brisbane-guide",
+    "slug": "commercial-fridge-brisbane-guide",
+    "title": "Commercial Fridge for Sale Brisbane: Models From $857",
+    "excerpt": "Looking for a commercial fridge for sale Brisbane venues can order online? Compare single, twin, triple door and upright models from $857, with real sizes, can counts and ratings. Free shipping.",
+    "image": "/images/products/rhino-sg3s-b-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "bar-fridges-sydney-guide",
+    "slug": "bar-fridges-sydney-guide",
+    "title": "Bar Fridges Sydney: Home and Outdoor Models From $377",
+    "excerpt": "Shopping for bar fridges Sydney homes and outdoor kitchens suit? Compare mini, 70 litre, 98 litre, under bench and alfresco models from $377, with real sizes and ratings. Free shipping.",
+    "image": "/images/products/rhino-gsp1h-ss-1.webp",
     "category": "Buying Guides",
     "readTime": "8 min read"
   }
