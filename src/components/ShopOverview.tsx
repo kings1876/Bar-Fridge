@@ -22,6 +22,19 @@ const GUIDES: { label: string; path: string }[] = [
   { label: 'Retro bar fridges for sale', path: '/retro-bar-fridge-for-sale-guide' }
 ];
 
+const MORE_MODELS: { label: string; path: string }[] = [
+  { label: 'Schmick SK126R-HD 132L', path: '/schmick-sk126r-hd-132l' },
+  { label: 'Schmick SK126R-B-HD 132L', path: '/schmick-sk126r-b-hd-132l' },
+  { label: 'Schmick SK146L-HD 164L', path: '/schmick-sk146l-hd-164l' },
+  { label: 'Schmick SK245-B-HD 274L', path: '/schmick-sk245-b-hd-274l' },
+  { label: 'Schmick MSF230 214L', path: '/schmick-msf230-214l' },
+  { label: 'Schmick BC70B 70L', path: '/schmick-bc70b-wc-70l' },
+  { label: 'Schmick HUS-SC50AB 50L', path: '/schmick-hus-sc50ab-50l' },
+  { label: 'Holden SC70 GTSR 70L', path: '/holden-sc70-ss-gtsr-w1-70l' },
+  { label: 'Rhino SGT1L 293L', path: '/rhino-sgt1l-bs-293l' },
+  { label: 'Bar fridges Perth guide', path: '/bar-fridges-perth-guide' }
+];
+
 /** Buying overview shown under the full product list (no category selected). */
 export const ShopOverview: React.FC = () => (
   <section className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-sm space-y-5" aria-labelledby="shop-overview-heading">
@@ -77,6 +90,16 @@ export const ShopOverview: React.FC = () => (
           {g.label} →
         </a>
       ))}
+    </div>
+    <div className="max-w-3xl space-y-2">
+      <h3 className="text-lg font-bold text-slate-900">More models and guides</h3>
+      <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm">
+        {MORE_MODELS.map((m) => (
+          <a key={m.path} href={m.path} onClick={(e) => go(e, m.path)} className="font-bold text-sky-700 hover:text-sky-800">
+            {m.label} →
+          </a>
+        ))}
+      </div>
     </div>
   </section>
 );
