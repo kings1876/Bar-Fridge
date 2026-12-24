@@ -62,3 +62,5 @@ Words = article body (H1 to footer) on the built page.
 | tall-slim-fridge-guide | tall slim fridge | tall and narrow refrigerator, fridge tall and narrow, standing fridge, upright refrigerator | 1,301 |
 | commercial-fridge-brisbane-guide | commercial fridge for sale brisbane | commercial bar refrigerator, commercial glass door bar fridge, fridges for sale brisbane, commercial bench fridge | 1,236 |
 | bar-fridges-sydney-guide | bar fridges sydney | small bar fridges, single bar fridge, outdoor kitchen bar fridge, outdoor bar fridges australia | 1,276 |
+| single-door-fridge-guide | single door fridge | one door fridge, glass door fridge, fridge only, bar fridge with glass door | 1,619 |
+| drinks-fridge-for-sale-guide | drinks fridge for sale | drink fridge for sale, drinks fridge, refrigerator beer, fridge beverage | 1,378 |
