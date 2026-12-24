@@ -30,6 +30,7 @@ import { PLAN_POSTS_25 } from './blogPostsPlan25';
 import { PLAN_POSTS_26 } from './blogPostsPlan26';
 import { PLAN_POSTS_27 } from './blogPostsPlan27';
 import { PLAN_POSTS_28 } from './blogPostsPlan28';
+import { PLAN_POSTS_29 } from './blogPostsPlan29';
 import { BLOG_EXTRAS } from './blogExtras';
 
 export const BLOG_POSTS: BlogPost[] = [
@@ -162,7 +163,8 @@ export const BLOG_POSTS: BlogPost[] = [
   ...PLAN_POSTS_25,
   ...PLAN_POSTS_26,
   ...PLAN_POSTS_27,
-  ...PLAN_POSTS_28
+  ...PLAN_POSTS_28,
+  ...PLAN_POSTS_29
 ];
 
 // Closing sections (see blogExtras.ts)

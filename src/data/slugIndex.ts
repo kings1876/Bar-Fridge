@@ -281,7 +281,9 @@ export const BLOG_SLUG_BY_ID: Record<string, string> = {
   "bar-fridge-width-guide": "bar-fridge-width-guide",
   "tall-slim-fridge-guide": "tall-slim-fridge-guide",
   "commercial-fridge-brisbane-guide": "commercial-fridge-brisbane-guide",
-  "bar-fridges-sydney-guide": "bar-fridges-sydney-guide"
+  "bar-fridges-sydney-guide": "bar-fridges-sydney-guide",
+  "single-door-fridge-guide": "single-door-fridge-guide",
+  "drinks-fridge-for-sale-guide": "drinks-fridge-for-sale-guide"
 };
 
 export interface BlogCard {
@@ -1003,6 +1005,24 @@ export const BLOG_CARDS: BlogCard[] = [
     "title": "Bar Fridges Sydney: Home and Outdoor Models From $377",
     "excerpt": "Shopping for bar fridges Sydney homes and outdoor kitchens suit? Compare mini, 70 litre, 98 litre, under bench and alfresco models from $377, with real sizes and ratings. Free shipping.",
     "image": "/images/products/rhino-gsp1h-ss-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "single-door-fridge-guide",
+    "slug": "single-door-fridge-guide",
+    "title": "Single Door Fridge Guide: Models From $297",
+    "excerpt": "Choosing a single door fridge? Compare mini, glass door, solid stainless, under bench and tall upright models from $297, with real sizes, can counts and ratings. Free shipping.",
+    "image": "/images/products/schmick-sk156r-sd-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "drinks-fridge-for-sale-guide",
+    "slug": "drinks-fridge-for-sale-guide",
+    "title": "Drinks Fridge for Sale: Models From $297, Free Shipping",
+    "excerpt": "Looking for a drinks fridge for sale online? Compare mini, glass door, tall and beer and wine models from $297, with real sizes, can counts and prices. Free shipping.",
+    "image": "/images/products/schmick-hus-ex108-1.webp",
     "category": "Buying Guides",
     "readTime": "8 min read"
   }

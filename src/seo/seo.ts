@@ -213,6 +213,18 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
     description:
       'Display fridges for sale for shops, cafes, offices and bars: lockable, heated glass and twin door models from $377. Free shipping, 2 year warranty.'
   },
+  'single-door-fridge-guide': {
+    keyword: 'single door fridge',
+    title: 'Single Door Fridge Guide: Models From $297',
+    description:
+      'Single door fridge guide: mini, glass door, solid stainless and tall models from $297, with real sizes and ratings. Free shipping, 2 year warranty.'
+  },
+  'drinks-fridge-for-sale-guide': {
+    keyword: 'drinks fridge for sale',
+    title: 'Drinks Fridge for Sale: Models From $297, Free Shipping',
+    description:
+      'Drinks fridge for sale online: mini, glass door, tall and beer and wine models from $297, with real sizes and can counts. Free shipping, 2 year warranty.'
+  },
   'commercial-fridge-brisbane-guide': {
     keyword: 'commercial fridge for sale brisbane',
     title: 'Commercial Fridge for Sale Brisbane: Models From $857',
