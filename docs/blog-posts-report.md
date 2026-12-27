@@ -64,3 +64,5 @@ Words = article body (H1 to footer) on the built page.
 | bar-fridges-sydney-guide | bar fridges sydney | small bar fridges, single bar fridge, outdoor kitchen bar fridge, outdoor bar fridges australia | 1,276 |
 | single-door-fridge-guide | single door fridge | one door fridge, glass door fridge, fridge only, bar fridge with glass door | 1,619 |
 | drinks-fridge-for-sale-guide | drinks fridge for sale | drink fridge for sale, drinks fridge, refrigerator beer, fridge beverage | 1,378 |
+| built-in-fridge-guide | built in fridge | built in fridges, in built fridge, fridge built, integrated bar fridge | 1,756 |
+| upright-freezers-for-sale-online-guide | upright freezers for sale | sale on upright freezers, small upright freezers for sale, for sale small freezer, freezer on sale | 1,530 |

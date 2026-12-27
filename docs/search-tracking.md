@@ -151,3 +151,5 @@ Actions taken 2026-12-22: retitled beer-fridge, lockable-bar-fridge, black-fridg
 Pending 2026-12-22: Bing sitemap and URL submissions for /commercial-fridge-brisbane-guide and /bar-fridges-sydney-guide (Bing Webmaster Tools signed out). Google indexing caught up.
 
 Pending 2026-12-24: Google sitemap resubmit + indexing requests for /single-door-fridge-guide and /drinks-fridge-for-sale-guide (Google signed out in the built-in browser), and Bing sitemap + URL submissions for those two plus /commercial-fridge-brisbane-guide and /bar-fridges-sydney-guide (Claude in Chrome not connected). IndexNow sent for the two new posts (HTTP 200).
+
+Pending 2026-12-27: Google sitemap resubmit + indexing requests for /built-in-fridge-guide and /upright-freezers-for-sale-online-guide, plus /single-door-fridge-guide and /drinks-fridge-for-sale-guide (Google signed out in the built-in browser); Bing sitemap + URL submissions for those four plus /commercial-fridge-brisbane-guide and /bar-fridges-sydney-guide (Claude in Chrome not connected). IndexNow returned 200 for the two new URLs.
