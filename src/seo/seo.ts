@@ -213,6 +213,18 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
     description:
       'Display fridges for sale for shops, cafes, offices and bars: lockable, heated glass and twin door models from $377. Free shipping, 2 year warranty.'
   },
+  'built-in-fridge-guide': {
+    keyword: 'built in fridge',
+    title: 'Built In Fridge Guide: Integrated Models From $997',
+    description:
+      'Built in fridge guide: integrated under counter, upright and outdoor models from $997, plus front venting options. Real sizes, free shipping, 2 year warranty.'
+  },
+  'upright-freezers-for-sale-online-guide': {
+    keyword: 'upright freezers for sale',
+    title: 'Upright Freezers for Sale: Built-In Models From $1,497',
+    description:
+      'Upright freezers for sale online: two built in uprights from $1,497 and compact freezers from $427, with real sizes and ratings. Free shipping, 2 year warranty.'
+  },
   'single-door-fridge-guide': {
     keyword: 'single door fridge',
     title: 'Single Door Fridge Guide: Models From $297',

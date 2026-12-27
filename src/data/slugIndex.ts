@@ -283,7 +283,9 @@ export const BLOG_SLUG_BY_ID: Record<string, string> = {
   "commercial-fridge-brisbane-guide": "commercial-fridge-brisbane-guide",
   "bar-fridges-sydney-guide": "bar-fridges-sydney-guide",
   "single-door-fridge-guide": "single-door-fridge-guide",
-  "drinks-fridge-for-sale-guide": "drinks-fridge-for-sale-guide"
+  "drinks-fridge-for-sale-guide": "drinks-fridge-for-sale-guide",
+  "built-in-fridge-guide": "built-in-fridge-guide",
+  "upright-freezers-for-sale-online-guide": "upright-freezers-for-sale-online-guide"
 };
 
 export interface BlogCard {
@@ -1023,6 +1025,24 @@ export const BLOG_CARDS: BlogCard[] = [
     "title": "Drinks Fridge for Sale: Models From $297, Free Shipping",
     "excerpt": "Looking for a drinks fridge for sale online? Compare mini, glass door, tall and beer and wine models from $297, with real sizes, can counts and prices. Free shipping.",
     "image": "/images/products/schmick-hus-ex108-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "built-in-fridge-guide",
+    "slug": "built-in-fridge-guide",
+    "title": "Built In Fridge Guide: Integrated Models From $997",
+    "excerpt": "Choosing a built in fridge? Compare our integrated under counter, upright and outdoor models from $997, plus front venting under bench options, with real sizes and ratings. Free shipping.",
+    "image": "/images/products/schmick-msl110-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "upright-freezers-for-sale-online-guide",
+    "slug": "upright-freezers-for-sale-online-guide",
+    "title": "Upright Freezers for Sale: Built-In Models From $1,497",
+    "excerpt": "Upright freezers for sale online: two built in upright models from $1,497 and compact under bench freezers from $427, with real sizes, noise and ratings. Free shipping across Australia.",
+    "image": "/images/products/schmick-msf230-1.webp",
     "category": "Buying Guides",
     "readTime": "8 min read"
   }
