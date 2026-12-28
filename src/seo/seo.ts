@@ -213,6 +213,18 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
     description:
       'Display fridges for sale for shops, cafes, offices and bars: lockable, heated glass and twin door models from $377. Free shipping, 2 year warranty.'
   },
+  'bbq-fridge-guide': {
+    keyword: 'bbq fridge',
+    title: 'BBQ Fridge Guide: Outdoor Models From $577',
+    description:
+      'BBQ fridge guide: alfresco and outdoor rated models from $577 for your patio or outdoor kitchen, with real sizes and can counts. Free shipping, 2 year warranty.'
+  },
+  'coloured-fridges-for-sale-guide': {
+    keyword: 'coloured fridges',
+    title: 'Coloured Fridges for Sale: Black, White, Stainless',
+    description:
+      'Coloured fridges for sale: black, stainless, white, retro and multi colour LED bar fridges from $297, with real sizes. Free shipping, 2 year warranty.'
+  },
   'built-in-fridge-guide': {
     keyword: 'built in fridge',
     title: 'Built In Fridge Guide: Integrated Models From $997',

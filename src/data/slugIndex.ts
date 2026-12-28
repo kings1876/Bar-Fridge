@@ -285,7 +285,9 @@ export const BLOG_SLUG_BY_ID: Record<string, string> = {
   "single-door-fridge-guide": "single-door-fridge-guide",
   "drinks-fridge-for-sale-guide": "drinks-fridge-for-sale-guide",
   "built-in-fridge-guide": "built-in-fridge-guide",
-  "upright-freezers-for-sale-online-guide": "upright-freezers-for-sale-online-guide"
+  "upright-freezers-for-sale-online-guide": "upright-freezers-for-sale-online-guide",
+  "bbq-fridge-guide": "bbq-fridge-guide",
+  "coloured-fridges-for-sale-guide": "coloured-fridges-for-sale-guide"
 };
 
 export interface BlogCard {
@@ -1043,6 +1045,24 @@ export const BLOG_CARDS: BlogCard[] = [
     "title": "Upright Freezers for Sale: Built-In Models From $1,497",
     "excerpt": "Upright freezers for sale online: two built in upright models from $1,497 and compact under bench freezers from $427, with real sizes, noise and ratings. Free shipping across Australia.",
     "image": "/images/products/schmick-msf230-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "bbq-fridge-guide",
+    "slug": "bbq-fridge-guide",
+    "title": "BBQ Fridge Guide: Outdoor Models From $577",
+    "excerpt": "Choosing a BBQ fridge for your patio or outdoor kitchen? Compare alfresco and outdoor rated models from $577, with real sizes, can counts and ratings. Free shipping across Australia.",
+    "image": "/images/products/schmick-hus-sc88-ss-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "coloured-fridges-for-sale-guide",
+    "slug": "coloured-fridges-for-sale-guide",
+    "title": "Coloured Fridges for Sale: Black, White, Stainless",
+    "excerpt": "Coloured fridges for sale online: black, stainless, white, retro and multi colour LED bar fridges from $297, with real sizes and ratings. Free shipping across Australia.",
+    "image": "/images/products/schmick-hus-bc46w-ret-1.webp",
     "category": "Buying Guides",
     "readTime": "8 min read"
   }

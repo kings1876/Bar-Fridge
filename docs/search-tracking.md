@@ -157,3 +157,40 @@ Pending 2026-12-27: Google sitemap resubmit + indexing requests for /built-in-fr
 Update 2026-12-27 (Claude in Chrome connected, Google signed in as the owner on the URL-prefix property https://www.barfridgesforsale.com.au/): sitemap resubmitted (307 pages read). Indexing requested for /built-in-fridge-guide and /upright-freezers-for-sale-online-guide. Google then returned Quota Exceeded, so still to request tomorrow: /single-door-fridge-guide and /drinks-fridge-for-sale-guide. Bing Webmaster Tools is signed out in that Chrome, so Bing sitemap + URL submissions are still pending for the 22, 24 and 27 December posts.
 
 Update 2026-12-27 (later): Bing signed in. Sitemap submitted (success) and 6 URLs submitted (success): commercial-fridge-brisbane-guide, bar-fridges-sydney-guide, single-door-fridge-guide, drinks-fridge-for-sale-guide, built-in-fridge-guide, upright-freezers-for-sale-online-guide. Bing is now up to date. Only Google indexing requests for single-door-fridge-guide and drinks-fridge-for-sale-guide remain (quota, retry 2026-12-28).
+
+## 28 Dec 2026 (28 days 29 Nov-26 Dec; automated run)
+
+Source: Search Console API through the OpenSEO connector (the built-in browser was signed out of Google). The API for 22 Nov-19 Dec returns the same totals as the 21 Dec entry (59 / 14,045 / 0.42% / 24.2), so the comparison is like for like. Index totals and external links are not in the API.
+
+| Metric | 21 Dec | 28 Dec | Change |
+|---|---|---|---|
+| Clicks | 59 | 47 | -12 (-20%) |
+| Impressions | 14K | 12.5K | -11% |
+| CTR | 0.4% | 0.38% | slightly down |
+| Avg position | 24.2 | 23.6 | +0.6 (better) |
+| Indexed | 286 | n/a | GSC index report not readable this run |
+| Not indexed | 15 | n/a | 17 of the URLs checked are not indexed (see Problems) |
+| External links | 28 | n/a | GSC links report not readable this run |
+
+Last 7 days vs the 7 before (20-26 Dec vs 13-19 Dec): clicks 21 -> 4, impressions 2,694 -> 2,708, CTR 0.78% -> 0.15%, position 19.2 -> 25.1. Christmas week, very small numbers: directional only.
+
+Watch-list queries (impressions @position, 21 Dec -> now): bar freezer 275 @20.2 (1 click) -> 247 @25.1 (0); bar fridge dimensions 113 @11.7 -> 108 @15.7; bar fridge width 40 @15.6 -> 28 @12.2 (better); retro bar fridge 66 @24.5 -> 59 @26.8; lockable fridge 71 @13.5 -> 83 @12.7; bar fridge depth 30 @8.3 -> 27 @9.4; lockable bar fridge 34 @6.5 -> 34 @6.8; slimline bar fridge 46 @12.2 -> 42 @12.2 (1 click); small bar freezer 68 @17.0 -> 50 @15.3; outdoor bar fridge 174 @52.9 -> 174 @54.5; drinks fridge for sale under 10 impressions. Also: bar fridge for sale 360 @14.5 -> 362 @20.6 (worse); bar fridges for sale 128 @10.0 (1 click) -> 63 @9.1 (0); black fridge 206 @14.2 -> 122 @18.2.
+Watch-list pages (impressions @position, clicks): dimensions 1,401 @17.0, 1 -> 1,113 @14.2, 1; shop 1,725 @38.3, 2 -> 1,455 @36.3, 1; outdoor-kitchen 188 @11.7, 2 -> 170 @9.7, 1; lockable 394 @10.4, 0 -> 399 @10.6, 0; beer-fridge 924 @6.8, 2 -> 1,021 @6.5, 1; slimline 325 @17.0, 4 -> 238 @17.1, 4; small-bar-freezer 659 @19.8, 1 -> 664 @19.1, 1; drink-fridge 19 @7.5 -> 16 @8.1; retro-for-sale 156 @18.9, 1 -> 202 @19.7, 1 (old URL 77 -> 56); branded-beer-fridge 0; vb-beer-fridge 104, 0 -> 80, 1; small-refrigerator-price 660 -> 552; commercial-bar-fridge-for-sale 103 -> 0; glass-door-refrigerators 29 -> 3; outdoor-bar-fridge-buyer 7; buy-a-wine-fridge 6.
+
+Opportunities (pos 5-30, 10+ impr, 0 clicks; top): bar fridge for sale (362 @20.6), bar fridges (359 @13.9), bar freezer (247 @25.1), black fridge (122 @18.2), bar fridge dimensions (108 @15.7), lockable fridge (83 @12.7), black fridge only sale australia (79 @29.1), black bar fridge (73 @16.3), bar fridges for sale (63 @9.1), bar fridge sizes (62 @18.3), retro bar fridge (59 @26.8), mini freezer (52 @16.7), small bar freezer (50 @15.3), best temperature for a beer fridge (50 @24.2). Pages 50+ impr, CTR under 1%: shop 1,455, dimensions 1,113, beer-fridge 1,021 (@6.5), homepage 891, small-bar-freezer 664, small-refrigerator-price 552, outdoor-bar-refrigerator 525, black-fridges 459, single-door category 447, lockable 399, top-bar-fridges-australia 352 (query "bar fridges" 276 @9.8, 0 clicks), wine-fridges-australia 336, mini-bar 334, bar-refrigerator-sizes 283, outdoor-cabinet 271.
+
+Problems:
+- Page drops over 25%: slimline impressions -27% (clicks flat), commercial-bar-fridge-for-sale 103 -> 0, glass-door-refrigerators 29 -> 3.
+- Google has not recrawled most retitled pages. Last crawl: beer-fridge 17 Oct, small-bar-freezer 17 Oct, drink-fridge 29 Oct, black-fridges 6 Nov, vs-comparison 20 Nov, shop 20 Nov, dimensions 8 Dec, lockable 18 Dec, slimline 20 Dec. So the 22 Dec titles (and several 15 Nov ones) cannot be judged yet, and the 22 Dec /shop links have not been seen. This corrects earlier entries that read "no CTR effect" for beer-fridge.
+- Crawled, not indexed (5, unchanged): fridges-on-sale-black-friday-guide, stainless-steel-outdoor-fridge-guide, bar-fridge-prices-australia-guide, rhino-env1l-sd-148l, cub-sc70-b-dry-70l.
+- Discovered, not indexed (6): schmick-hus-sc50ab-50l, schmick-msf230-214l, schmick-sk126r-b-hd-132l, schmick-sk126r-hd-132l, schmick-sk146l-hd-164l, schmick-sk245-b-hd-274l.
+- Unknown to Google (6, all in the 307-URL sitemap): drinks-fridge-for-sale-guide, buy-freezer-online-guide, bar-fridges-perth-guide, holden-sc70-ss-gtsr-w1-70l, rhino-sgt1l-bs-293l, schmick-bc70b-wc-70l.
+- Indexed since last week: single-door-fridge, built-in-fridge, upright-freezers-online, commercial-fridge-brisbane, bar-fridges-sydney, rhino-fridges, bar-fridge-width, tall-slim-fridge guides.
+- Old /retro-bar-fridge-guide is still indexed (last crawled 17 Oct, before the 301).
+
+Next actions:
+1. Request indexing for beer-fridge, bar-fridge-dimensions and black-fridges guides, /shop, then drinks-fridge-for-sale, buy-freezer-online, small-bar-freezer and the old retro URL (daily quota applies). Replaces the pending single-door request (now indexed).
+2. Do not retitle beer-fridge, dimensions, black-fridges or lockable again until recrawled; judge 2-3 weeks after that.
+3. Homepage (crawled 27 Dec): add links to drinks-fridge-for-sale, buy-freezer-online, bar-fridges-perth and the unindexed products.
+4. "bar fridge for sale" is split between the homepage (240 impr @15.8) and /shop (140 @31): link to the homepage with that anchor from /shop and guides. Retitle top-bar-fridges-for-sale-australia for "bar fridges" (@9.8, 0 clicks).
+5. Backlinks: a few real AU links to category pages and guides (outdoor bar fridge is still @54).

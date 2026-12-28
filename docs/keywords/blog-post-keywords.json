@@ -419,5 +419,7 @@
   "single-door-fridge-guide": {"primary": "single door fridge", "supporting": ["one door fridge", "glass door fridge", "fridge only", "bar fridge with glass door"]},
   "drinks-fridge-for-sale-guide": {"primary": "drinks fridge for sale", "supporting": ["drink fridge for sale", "drinks fridge", "refrigerator beer", "fridge beverage"]},
   "built-in-fridge-guide": {"primary": "built in fridge", "supporting": ["built in fridges", "in built fridge", "fridge built", "integrated bar fridge"]},
-  "upright-freezers-for-sale-online-guide": {"primary": "upright freezers for sale", "supporting": ["sale on upright freezers", "small upright freezers for sale", "for sale small freezer", "freezer on sale"]}
+  "upright-freezers-for-sale-online-guide": {"primary": "upright freezers for sale", "supporting": ["sale on upright freezers", "small upright freezers for sale", "for sale small freezer", "freezer on sale"]},
+  "bbq-fridge-guide": {"primary": "bbq fridge", "supporting": ["barbecue with fridge", "outdoor bbq fridge", "bbq refrigerator", "bbq fridge combo"]},
+  "coloured-fridges-for-sale-guide": {"primary": "coloured fridges", "supporting": ["white fridge", "refrigerator in white", "fridge white", "black colour fridge"]}
 }
