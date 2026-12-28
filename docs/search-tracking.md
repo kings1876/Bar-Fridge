@@ -194,3 +194,5 @@ Next actions:
 3. Homepage (crawled 27 Dec): add links to drinks-fridge-for-sale, buy-freezer-online, bar-fridges-perth and the unindexed products.
 4. "bar fridge for sale" is split between the homepage (240 impr @15.8) and /shop (140 @31): link to the homepage with that anchor from /shop and guides. Retitle top-bar-fridges-for-sale-australia for "bar fridges" (@9.8, 0 clicks).
 5. Backlinks: a few real AU links to category pages and guides (outdoor bar fridge is still @54).
+
+2026-12-28: all submissions done. Google sitemap resubmitted (309 pages); indexing requested for drinks-fridge-for-sale-guide, bbq-fridge-guide and coloured-fridges-for-sale-guide (single-door-fridge-guide already indexed). Bing sitemap + URLs for the two new posts submitted. IndexNow 200. Nothing pending.

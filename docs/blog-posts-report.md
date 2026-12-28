@@ -66,3 +66,5 @@ Words = article body (H1 to footer) on the built page.
 | drinks-fridge-for-sale-guide | drinks fridge for sale | drink fridge for sale, drinks fridge, refrigerator beer, fridge beverage | 1,378 |
 | built-in-fridge-guide | built in fridge | built in fridges, in built fridge, fridge built, integrated bar fridge | 1,756 |
 | upright-freezers-for-sale-online-guide | upright freezers for sale | sale on upright freezers, small upright freezers for sale, for sale small freezer, freezer on sale | 1,530 |
+| bbq-fridge-guide | bbq fridge | barbecue with fridge, outdoor bbq fridge, bbq refrigerator, bbq fridge combo | 1,548 |
+| coloured-fridges-for-sale-guide | coloured fridges | white fridge, refrigerator in white, fridge white, black colour fridge | 1,473 |
