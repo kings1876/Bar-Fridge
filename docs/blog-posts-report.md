@@ -68,3 +68,5 @@ Words = article body (H1 to footer) on the built page.
 | upright-freezers-for-sale-online-guide | upright freezers for sale | sale on upright freezers, small upright freezers for sale, for sale small freezer, freezer on sale | 1,530 |
 | bbq-fridge-guide | bbq fridge | barbecue with fridge, outdoor bbq fridge, bbq refrigerator, bbq fridge combo | 1,548 |
 | coloured-fridges-for-sale-guide | coloured fridges | white fridge, refrigerator in white, fridge white, black colour fridge | 1,473 |
+| benchtop-fridge-guide | benchtop fridge | mini milk fridge, mini fridge retro, bar small fridge, single door small fridge | 1,542 |
+| fridge-delivery-australia-guide | fridge delivery | fridge same day delivery, refrigerator free delivery, fridge next day delivery | 1,652 |
