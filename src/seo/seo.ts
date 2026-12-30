@@ -213,6 +213,18 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
     description:
       'Display fridges for sale for shops, cafes, offices and bars: lockable, heated glass and twin door models from $377. Free shipping, 2 year warranty.'
   },
+  'benchtop-fridge-guide': {
+    keyword: 'benchtop fridge',
+    title: 'Benchtop Fridge Guide: Mini Models From $377',
+    description:
+      'Benchtop fridge guide: compact single door models from $377, with real sizes, can counts and noise levels. Free shipping across Australia, 2 year warranty.'
+  },
+  'fridge-delivery-australia-guide': {
+    keyword: 'fridge delivery',
+    title: 'Fridge Delivery Australia: Free Shipping, Metro 2-3 Days',
+    description:
+      'Fridge delivery across Australia: free shipping on every bar fridge, real timelines by region and fridges from $377. 2 year warranty.'
+  },
   'bbq-fridge-guide': {
     keyword: 'bbq fridge',
     title: 'BBQ Fridge Guide: Outdoor Models From $577',

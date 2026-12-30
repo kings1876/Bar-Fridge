@@ -287,7 +287,9 @@ export const BLOG_SLUG_BY_ID: Record<string, string> = {
   "built-in-fridge-guide": "built-in-fridge-guide",
   "upright-freezers-for-sale-online-guide": "upright-freezers-for-sale-online-guide",
   "bbq-fridge-guide": "bbq-fridge-guide",
-  "coloured-fridges-for-sale-guide": "coloured-fridges-for-sale-guide"
+  "coloured-fridges-for-sale-guide": "coloured-fridges-for-sale-guide",
+  "benchtop-fridge-guide": "benchtop-fridge-guide",
+  "fridge-delivery-australia-guide": "fridge-delivery-australia-guide"
 };
 
 export interface BlogCard {
@@ -1063,6 +1065,24 @@ export const BLOG_CARDS: BlogCard[] = [
     "title": "Coloured Fridges for Sale: Black, White, Stainless",
     "excerpt": "Coloured fridges for sale online: black, stainless, white, retro and multi colour LED bar fridges from $297, with real sizes and ratings. Free shipping across Australia.",
     "image": "/images/products/schmick-hus-bc46w-ret-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "benchtop-fridge-guide",
+    "slug": "benchtop-fridge-guide",
+    "title": "Benchtop Fridge Guide: Mini Models From $377",
+    "excerpt": "Choosing a benchtop fridge? Compare compact single door models from $377, with real sizes, can counts, noise and ratings. Free shipping across Australia.",
+    "image": "/images/products/schmick-hus-sc23c-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "fridge-delivery-australia-guide",
+    "slug": "fridge-delivery-australia-guide",
+    "title": "Fridge Delivery Australia: Free Shipping, Metro 2-3 Days",
+    "excerpt": "Fridge delivery across Australia with free shipping on every bar fridge, real timelines by region and fridges from $377. See what to order and how delivery works.",
+    "image": "/images/products/schmick-hus-bc46b2-1.webp",
     "category": "Buying Guides",
     "readTime": "8 min read"
   }

@@ -421,5 +421,7 @@
   "built-in-fridge-guide": {"primary": "built in fridge", "supporting": ["built in fridges", "in built fridge", "fridge built", "integrated bar fridge"]},
   "upright-freezers-for-sale-online-guide": {"primary": "upright freezers for sale", "supporting": ["sale on upright freezers", "small upright freezers for sale", "for sale small freezer", "freezer on sale"]},
   "bbq-fridge-guide": {"primary": "bbq fridge", "supporting": ["barbecue with fridge", "outdoor bbq fridge", "bbq refrigerator", "bbq fridge combo"]},
-  "coloured-fridges-for-sale-guide": {"primary": "coloured fridges", "supporting": ["white fridge", "refrigerator in white", "fridge white", "black colour fridge"]}
+  "coloured-fridges-for-sale-guide": {"primary": "coloured fridges", "supporting": ["white fridge", "refrigerator in white", "fridge white", "black colour fridge"]},
+  "benchtop-fridge-guide": {"primary": "benchtop fridge", "supporting": ["mini milk fridge", "mini fridge retro", "bar small fridge", "single door small fridge"]},
+  "fridge-delivery-australia-guide": {"primary": "fridge delivery", "supporting": ["fridge same day delivery", "refrigerator free delivery", "fridge next day delivery"]}
 }
