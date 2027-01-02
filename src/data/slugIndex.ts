@@ -289,7 +289,9 @@ export const BLOG_SLUG_BY_ID: Record<string, string> = {
   "bbq-fridge-guide": "bbq-fridge-guide",
   "coloured-fridges-for-sale-guide": "coloured-fridges-for-sale-guide",
   "benchtop-fridge-guide": "benchtop-fridge-guide",
-  "fridge-delivery-australia-guide": "fridge-delivery-australia-guide"
+  "fridge-delivery-australia-guide": "fridge-delivery-australia-guide",
+  "outdoor-fridge-guide": "outdoor-fridge-guide",
+  "second-hand-fridge-for-sale-guide": "second-hand-fridge-for-sale-guide"
 };
 
 export interface BlogCard {
@@ -1083,6 +1085,24 @@ export const BLOG_CARDS: BlogCard[] = [
     "title": "Fridge Delivery Australia: Free Shipping, Metro 2-3 Days",
     "excerpt": "Fridge delivery across Australia with free shipping on every bar fridge, real timelines by region and fridges from $377. See what to order and how delivery works.",
     "image": "/images/products/schmick-hus-bc46b2-1.webp",
+    "category": "Buying Guides",
+    "readTime": "8 min read"
+  },
+  {
+    "id": "outdoor-fridge-guide",
+    "slug": "outdoor-fridge-guide",
+    "title": "Outdoor Fridge Guide: Alfresco Models From $397",
+    "excerpt": "Choosing an outdoor fridge? Compare 11 purpose-built outdoor models plus indoor and alfresco fridges from $397, with real sizes, noise and ratings. Free shipping.",
+    "image": "/images/products/rhino-env1r-ss-1.webp",
+    "category": "Buying Guides",
+    "readTime": "9 min read"
+  },
+  {
+    "id": "second-hand-fridge-for-sale-guide",
+    "slug": "second-hand-fridge-for-sale-guide",
+    "title": "Fridge Second Hand for Sale? New Fridges From $297",
+    "excerpt": "Looking for a fridge second hand for sale? Compare used fridges with new models from $297, with a 2 year warranty, free shipping and real sizes and prices.",
+    "image": "/images/products/schmick-hus-sc50b-1.webp",
     "category": "Buying Guides",
     "readTime": "8 min read"
   }

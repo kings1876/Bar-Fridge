@@ -225,6 +225,18 @@ const BLOG_SEO: Record<string, { keyword: string; title: string; description: st
     description:
       'Fridge delivery across Australia: free shipping on every bar fridge, real timelines by region and fridges from $377. 2 year warranty.'
   },
+  'outdoor-fridge-guide': {
+    keyword: 'outdoor fridge',
+    title: 'Outdoor Fridge Guide: Alfresco Models From $397',
+    description:
+      'Outdoor fridge guide: 11 purpose-built outdoor models plus alfresco fridges from $397, with real sizes, noise and ratings. Free shipping, 2 year warranty.'
+  },
+  'second-hand-fridge-for-sale-guide': {
+    keyword: 'fridge second hand for sale',
+    title: 'Fridge Second Hand for Sale? New Fridges From $297',
+    description:
+      'Fridge second hand for sale? Compare used fridges with new models from $297. Free shipping across Australia, 2 year warranty and 30 day returns.'
+  },
   'bbq-fridge-guide': {
     keyword: 'bbq fridge',
     title: 'BBQ Fridge Guide: Outdoor Models From $577',

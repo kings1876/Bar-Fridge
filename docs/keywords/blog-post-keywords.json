@@ -423,5 +423,7 @@
   "bbq-fridge-guide": {"primary": "bbq fridge", "supporting": ["barbecue with fridge", "outdoor bbq fridge", "bbq refrigerator", "bbq fridge combo"]},
   "coloured-fridges-for-sale-guide": {"primary": "coloured fridges", "supporting": ["white fridge", "refrigerator in white", "fridge white", "black colour fridge"]},
   "benchtop-fridge-guide": {"primary": "benchtop fridge", "supporting": ["mini milk fridge", "mini fridge retro", "bar small fridge", "single door small fridge"]},
-  "fridge-delivery-australia-guide": {"primary": "fridge delivery", "supporting": ["fridge same day delivery", "refrigerator free delivery", "fridge next day delivery"]}
+  "fridge-delivery-australia-guide": {"primary": "fridge delivery", "supporting": ["fridge same day delivery", "refrigerator free delivery", "fridge next day delivery"]},
+  "outdoor-fridge-guide": {"primary": "outdoor fridge", "supporting": ["outdoor fridges", "outdoor bar fridges", "outdoor bbq kitchen", "outdoor kitchen australia"]},
+  "second-hand-fridge-for-sale-guide": {"primary": "fridge second hand for sale", "supporting": ["fridge sale second hand", "used fridges for sale", "used fridge sale", "second hand freezer for sale"]}
 }
