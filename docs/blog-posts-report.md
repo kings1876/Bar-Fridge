@@ -70,3 +70,5 @@ Words = article body (H1 to footer) on the built page.
 | coloured-fridges-for-sale-guide | coloured fridges | white fridge, refrigerator in white, fridge white, black colour fridge | 1,473 |
 | benchtop-fridge-guide | benchtop fridge | mini milk fridge, mini fridge retro, bar small fridge, single door small fridge | 1,542 |
 | fridge-delivery-australia-guide | fridge delivery | fridge same day delivery, refrigerator free delivery, fridge next day delivery | 1,652 |
+| outdoor-fridge-guide | outdoor fridge | outdoor fridges, outdoor bar fridges, outdoor bbq kitchen, outdoor kitchen australia | 1,898 |
+| second-hand-fridge-for-sale-guide | fridge second hand for sale | fridge sale second hand, used fridges for sale, used fridge sale, second hand freezer for sale | 1,679 |
